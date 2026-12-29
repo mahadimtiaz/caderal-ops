@@ -1,6 +1,6 @@
 # Customer message intent classifier (Thistle & Pine support router)
 
-**Name:** [name]  **Roll number:** [roll number]  **Assigned model:** Logistic regression
+**Name:** Mahad Imtiaz  **Assigned model:** Logistic regression
 
 ## The problem
 The model reads one customer message and predicts which of six intents it belongs to: `order_tracking`, `order_action`, `product_question`, `policy_question`, `escalation` or `chit_chat`. The support system of an online homeware shop uses the prediction to decide who handles the message: the Orders agent, the Support agent or the Escalation agent, which hands over to a person. The shop, Thistle & Pine, is fictional.
@@ -9,7 +9,7 @@ The model reads one customer message and predicts which of six intents it belong
 Messages from the caderal-ops project: 1,320 rows with `text` and `label`.
 
 - **Link:** https://github.com/mahadimtiaz/caderal-ops/tree/main/finetune/data
-- **Licence:** the repository has no licence file. [Confirm permission to use it]
+- **Licence:** the repository has no licence file. The data is used with the project owner's permission.
 - **Where to put it:** the files are already in `data/`. `src/task1_data.py` removes 135 repeated messages and makes the three splits.
 - **Images for the CNN:** Fashion-MNIST, downloaded to `data/raw/` on the first run (about 30 MB, plus 45 MB for ResNet18).
 
@@ -63,4 +63,4 @@ Macro-F1, with whole sentence templates kept in one split:
 - Fashion-MNIST: https://github.com/zalandoresearch/fashion-mnist
 - ResNet18 weights: torchvision
 - Libraries: scikit-learn, NumPy, pandas, Matplotlib, seaborn, TensorFlow/Keras, PyTorch
-- Claude, an AI assistant, wrote the code, ran the experiments and drafted the report text. [Adjust to your course rules]
+- Claude, an AI assistant, wrote the code, ran the experiments and drafted the report text.
