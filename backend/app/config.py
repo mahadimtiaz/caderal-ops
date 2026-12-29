@@ -52,6 +52,8 @@ class Settings(BaseSettings):
     # --- Dashboard / API ---
     jwt_secret: str = ""                 # blank = random per process (everyone is signed out on restart)
     jwt_hours: int = 12
+    # Demo switch: "admin" or "agent" lets ANYONE into the dashboard with that role, no password. Blank = login needed.
+    open_access: str = ""
     cors_origins: str = "http://localhost:3000"   # comma-separated dashboard URLs
     # First-run staff accounts (created only if the users table is empty). CHANGE THESE in production.
     admin_email: str = "admin@thistleandpine.co.uk"

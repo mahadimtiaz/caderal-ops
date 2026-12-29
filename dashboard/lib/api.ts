@@ -2,6 +2,14 @@
 const RAW_API_URL = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000").replace(/\/$/, "");
 // Deployed: same-origin "/backend", which Vercel forwards to the API (see next.config.mjs). Local dev: call it directly.
 export const API_URL = RAW_API_URL.includes("localhost") ? RAW_API_URL : "/backend";
+
+/** Hosted site with no backend configured: there is no server to sign in to and no data to protect, so the dashboard opens as an empty preview. */
+export function isPreview(): boolean {
+  return typeof window !== "undefined" && API_URL.includes("localhost")
+    && !["localhost", "127.0.0.1"].includes(window.location.hostname);
+}
+const PREVIEW_MESSAGE = "Preview only: the backend is not connected, so there is no data to show yet.";
+
 const TOKEN_KEY = "tp_token";
 const USER_KEY = "tp_user";
 
@@ -26,6 +34,7 @@ export class ApiError extends Error {
 }
 
 export async function api<T = unknown>(path: string, init: RequestInit = {}): Promise<T> {
+  if (isPreview()) throw new ApiError(0, PREVIEW_MESSAGE);
   const token = getToken();
   const headers: Record<string, string> = { ...(init.headers as Record<string, string>) };
   if (init.body && !headers["Content-Type"]) headers["Content-Type"] = "application/json";
@@ -54,6 +63,7 @@ export const put = <T = unknown>(path: string, body: unknown) => api<T>(path, { 
 
 /** POST that answers with Server-Sent Events (the customer chat). Calls onEvent for every `data:` line. */
 export async function postStream(path: string, body: unknown, onEvent: (e: LiveEvent) => void): Promise<void> {
+  if (isPreview()) throw new ApiError(0, PREVIEW_MESSAGE);
   const res = await fetch(`${API_URL}${path}`, {
     method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
   });

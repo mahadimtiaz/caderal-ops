@@ -264,6 +264,19 @@ def login(body: LoginIn):
     return {"token": make_token(u), "user": user_out(u)}
 
 
+@app.post("/api/auth/open")
+def open_login():
+    """Demo mode (OPEN_ACCESS=admin|agent): sign a visitor in without a password. Off by default."""
+    role = get_settings().open_access.strip().lower()
+    if role not in ("admin", "agent"):
+        raise HTTPException(403, "Login required")
+    with SessionLocal() as s:
+        u = s.query(User).filter(User.role == role, User.active.is_(True)).order_by(User.id).first()
+    if u is None:
+        raise HTTPException(503, "No staff account available")
+    return {"token": make_token(u), "user": user_out(u)}
+
+
 @app.get("/api/auth/me")
 def me(user: User = Depends(current_user)):
     return user_out(user)

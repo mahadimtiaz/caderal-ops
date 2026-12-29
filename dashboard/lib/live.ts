@@ -1,7 +1,7 @@
 "use client";
 // Live feed of every conversation (GET /api/live). One EventSource per tab, shared by all components.
 import { useEffect, useRef, useState } from "react";
-import { API_URL, getToken, LiveEvent } from "./api";
+import { API_URL, getToken, isPreview, LiveEvent } from "./api";
 
 type Listener = (e: LiveEvent) => void;
 const listeners = new Set<Listener>();
@@ -10,7 +10,7 @@ let source: EventSource | null = null;
 let connected = false;
 
 function ensureSource() {
-  if (source || typeof window === "undefined") return;
+  if (source || typeof window === "undefined" || isPreview()) return;
   const token = getToken();
   if (!token) return;
   source = new EventSource(`${API_URL}/api/live?token=${encodeURIComponent(token)}`);

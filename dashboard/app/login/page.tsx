@@ -1,7 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { FormEvent, useState } from "react";
-import { post, saveSession, User } from "@/lib/api";
+import { FormEvent, useEffect, useState } from "react";
+import { isPreview, post, saveSession, User } from "@/lib/api";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -9,6 +9,19 @@ export default function LoginPage() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [checking, setChecking] = useState(true);
+
+  // Demo mode: if the backend has OPEN_ACCESS on, skip the sign-in form.
+  useEffect(() => {
+    if (isPreview()) {
+      saveSession("preview", { id: 0, email: "No sign-in needed", name: "Guest", role: "admin" });
+      router.replace("/conversations");
+      return;
+    }
+    post<{ token: string; user: User }>("/api/auth/open", {})
+      .then((r) => { saveSession(r.token, r.user); router.replace("/conversations"); })
+      .catch(() => setChecking(false));
+  }, [router]);
 
   async function submit(e: FormEvent) {
     e.preventDefault();
@@ -24,6 +37,8 @@ export default function LoginPage() {
       setBusy(false);
     }
   }
+
+  if (checking) return <div className="center-page muted">Loading…</div>;
 
   return (
     <div className="center-page">

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
-import { api, clearSession, Counts, getStoredUser, getToken, User } from "@/lib/api";
+import { api, clearSession, Counts, getStoredUser, getToken, isPreview, User } from "@/lib/api";
 import { closeLive, useLive, useLiveStatus } from "@/lib/live";
 
 const UserCtx = createContext<User | null>(null);
@@ -60,11 +60,11 @@ export default function Shell({ children, adminOnly = false }: { children: React
           <Link href="/chat" target="_blank" className="nav-link"><span>Customer chat ↗</span></Link>
           <div className="sidebar-foot">
             <div className="row" style={{ justifyContent: "space-between" }}>
-              <span><span className={`live-dot ${liveOk ? "" : "off"}`} /> {liveOk ? "Live" : "Reconnecting…"}</span>
+              <span><span className={`live-dot ${liveOk ? "" : "off"}`} /> {liveOk ? "Live" : isPreview() ? "Preview" : "Reconnecting…"}</span>
               <span className="pill">{user.role}</span>
             </div>
             <div style={{ margin: "8px 0 6px" }} className="muted">{user.email}</div>
-            <button className="btn sm" onClick={logout}>Sign out</button>
+            {!isPreview() && <button className="btn sm" onClick={logout}>Sign out</button>}
           </div>
         </aside>
         <main className="main">
