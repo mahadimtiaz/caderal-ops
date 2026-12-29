@@ -1,0 +1,53 @@
+{
+ "generated": 1200,
+ "duplicates": 135,
+ "conflicts": 0,
+ "clean": 1065,
+ "split": {
+  "train": {
+   "rows": 754,
+   "share": 0.707981220657277,
+   "templates": 99,
+   "classes": {
+    "order_tracking": 139,
+    "order_action": 139,
+    "product_question": 136,
+    "policy_question": 108,
+    "escalation": 122,
+    "chit_chat": 110
+   }
+  },
+  "validation": {
+   "rows": 162,
+   "share": 0.15211267605633802,
+   "templates": 20,
+   "classes": {
+    "order_tracking": 26,
+    "order_action": 30,
+    "product_question": 27,
+    "policy_question": 23,
+    "escalation": 35,
+    "chit_chat": 21
+   }
+  },
+  "test": {
+   "rows": 149,
+   "share": 0.13990610328638498,
+   "templates": 20,
+   "classes": {
+    "order_tracking": 25,
+    "order_action": 27,
+    "product_question": 30,
+    "policy_question": 19,
+    "escalation": 24,
+    "chit_chat": 24
+   }
+  }
+ },
+ "sha": {
+  "test": "a5352615905c5f38c021f93c61c853178bc82d9cf0a1c730b17ad0603f3e2ceb",
+  "handwritten": "03b0fded006404211729067a873f571f4eef580a2520c8a84f0a45bb42d2310a"
+ },
+ "handwritten": 120,
+ "overlap": 0
+}

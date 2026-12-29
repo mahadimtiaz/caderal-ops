@@ -1,0 +1,248 @@
+{
+ "metrics": {
+  "accuracy": 0.7098765432098766,
+  "macro_f1": 0.6889804259667273
+ },
+ "report": {
+  "chit_chat": {
+   "precision": 1.0,
+   "recall": 0.42857142857142855,
+   "f1-score": 0.6,
+   "support": 21.0
+  },
+  "escalation": {
+   "precision": 0.9,
+   "recall": 0.7714285714285715,
+   "f1-score": 0.8307692307692308,
+   "support": 35.0
+  },
+  "order_action": {
+   "precision": 0.5813953488372093,
+   "recall": 0.8333333333333334,
+   "f1-score": 0.684931506849315,
+   "support": 30.0
+  },
+  "order_tracking": {
+   "precision": 0.6842105263157895,
+   "recall": 0.5,
+   "f1-score": 0.5777777777777777,
+   "support": 26.0
+  },
+  "policy_question": {
+   "precision": 0.6363636363636364,
+   "recall": 0.6086956521739131,
+   "f1-score": 0.6222222222222222,
+   "support": 23.0
+  },
+  "product_question": {
+   "precision": 0.6923076923076923,
+   "recall": 1.0,
+   "f1-score": 0.8181818181818182,
+   "support": 27.0
+  },
+  "accuracy": 0.7098765432098766,
+  "macro avg": {
+   "precision": 0.7490462006373879,
+   "recall": 0.6903381642512078,
+   "f1-score": 0.6889804259667273,
+   "support": 162.0
+  },
+  "weighted avg": {
+   "precision": 0.7472839844320873,
+   "recall": 0.7098765432098766,
+   "f1-score": 0.7015377204113886,
+   "support": 162.0
+  }
+ },
+ "cm": [
+  [
+   13,
+   13,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   3,
+   25,
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   27,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   8,
+   14,
+   1,
+   0
+  ],
+  [
+   3,
+   5,
+   0,
+   0,
+   27,
+   0
+  ],
+  [
+   0,
+   0,
+   4,
+   8,
+   0,
+   9
+  ]
+ ],
+ "cm_matches": true,
+ "auc": {
+  "order_tracking": 0.9253393665158371,
+  "order_action": 0.9194444444444445,
+  "product_question": 0.9950617283950618,
+  "policy_question": 0.9558961526431029,
+  "escalation": 0.9739032620922385,
+  "chit_chat": 0.955758189800743
+ },
+ "ap": {
+  "order_tracking": 0.7674461049446724,
+  "order_action": 0.6015502694164213,
+  "product_question": 0.977273469317725,
+  "policy_question": 0.7953024199616738,
+  "escalation": 0.8907539708103286,
+  "chit_chat": 0.7911598417054513
+ },
+ "settings": [
+  {
+   "ngram": 1,
+   "C": 0.01,
+   "accuracy": 0.5987654320987654,
+   "macro_f1": 0.5360492517968658
+  },
+  {
+   "ngram": 1,
+   "C": 0.1,
+   "accuracy": 0.6419753086419753,
+   "macro_f1": 0.6061839546730764
+  },
+  {
+   "ngram": 1,
+   "C": 1,
+   "accuracy": 0.7345679012345679,
+   "macro_f1": 0.7139246574029182
+  },
+  {
+   "ngram": 1,
+   "C": 10,
+   "accuracy": 0.7839506172839507,
+   "macro_f1": 0.7796061577311577
+  },
+  {
+   "ngram": 1,
+   "C": 100,
+   "accuracy": 0.7407407407407407,
+   "macro_f1": 0.7289578111946534
+  },
+  {
+   "ngram": 2,
+   "C": 0.01,
+   "accuracy": 0.5925925925925926,
+   "macro_f1": 0.5129623387099528
+  },
+  {
+   "ngram": 2,
+   "C": 0.1,
+   "accuracy": 0.6111111111111112,
+   "macro_f1": 0.5809597769410447
+  },
+  {
+   "ngram": 2,
+   "C": 1,
+   "accuracy": 0.7098765432098766,
+   "macro_f1": 0.6889804259667273
+  },
+  {
+   "ngram": 2,
+   "C": 10,
+   "accuracy": 0.7222222222222222,
+   "macro_f1": 0.7117407481218224
+  },
+  {
+   "ngram": 2,
+   "C": 100,
+   "accuracy": 0.7037037037037037,
+   "macro_f1": 0.6857154412966073
+  }
+ ],
+ "top": {
+  "order_tracking": [
+   "n_digits",
+   "on",
+   "on my",
+   "yet",
+   "ago and",
+   "nothing yet",
+   "ordered",
+   "its"
+  ],
+  "order_action": [
+   "n_digits",
+   "refund",
+   "opening_first person",
+   "to exchange",
+   "exchange my",
+   "exchange",
+   "n_words",
+   "like"
+  ],
+  "product_question": [
+   "is the",
+   "the",
+   "opening_question word",
+   "opening_yes/no question",
+   "sell",
+   "clean",
+   "clean my",
+   "do clean"
+  ],
+  "policy_question": [
+   "do",
+   "deliver",
+   "is there",
+   "pay",
+   "delivery",
+   "discount",
+   "to",
+   "there"
+  ],
+  "escalation": [
+   "n_chars",
+   "this",
+   "opening_other",
+   "n_words",
+   "contacting my",
+   "contacting",
+   "solicitor about",
+   "about this"
+  ],
+  "chit_chat": [
+   "help",
+   "me",
+   "opening_greeting",
+   "me with",
+   "maths homework",
+   "help me",
+   "maths",
+   "my maths"
+  ]
+ }
+}

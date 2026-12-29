@@ -1,0 +1,150 @@
+text,label,template
+Hi there - how much is the pillow,product_question,product_question:4
+"my delivery is late, order tp-100366",order_tracking,order_tracking:17
+"Hi, the knife block caught fire in my kitchen",escalation,escalation:3
+whats the difference between ur pine pro pans and the normal ones,product_question,product_question:12
+what wattage is the pasta bowls,product_question,product_question:18
+How do i send back my knife block? order TP-100338,order_action,order_action:5
+is the soy candle suitable for a king size bed,product_question,product_question:13
+Hi there - ok,chit_chat,chit_chat:18
+hey how much is the bamboo bath mat,product_question,product_question:4
+can I use two discount codes,policy_question,policy_question:10
+the sideboard caught fire in my kitchen,escalation,escalation:3
+when is the bamboo bath mat I ordered going to arrive?,order_tracking,order_tracking:22
+"i was charged twice for TP-100142, can you refund one",order_action,order_action:13
+where is my order TP-100212,order_tracking,order_tracking:0
+Where is my ordr TP-100240,order_tracking,order_tracking:0
+is the wine glasses suitable for a king size bed,product_question,product_question:13
+ok asap,chit_chat,chit_chat:18
+"Hello, what wattage is the reed diffuser",product_question,product_question:18
+what wattage is the storage ottoman,product_question,product_question:18
+"Hello, hello there",chit_chat,chit_chat:1
+please cancel my order tp-100457,order_action,order_action:1
+hey put me through to your complaints department,escalation,escalation:17
+how do i send back my coffee mugs? oder tp-100233,order_action,order_action:5
+Hello there,chit_chat,chit_chat:1
+who made you,chit_chat,chit_chat:11
+"Hi, Hello there",chit_chat,chit_chat:1
+the reed diffuser caught fire in my kitchen,escalation,escalation:3
+the knife block caught fire in my kitchen,escalation,escalation:3
+how do i send back my table lamp? order tp-100226,order_action,order_action:5
+"i was charged twice for TP-100177, can you refund one",order_action,order_action:13
+where is my order TP-100506,order_tracking,order_tracking:0
+"my delivery is late, order TP-100212",order_tracking,order_tracking:17
+how much is the pillow,product_question,product_question:4
+when is the sideboard I ordered going to arrive? cheers,order_tracking,order_tracking:22
+"i was charged twice for tp-100366, can you refund one",order_action,order_action:13
+the bamboo bath mat caught fire in my kitchen,escalation,escalation:3
+please cancel my oder TP-100233,order_action,order_action:1
+how do i send back my toaster? order TP-100436,order_action,order_action:5
+when is the wine glasses i ordered going to arrive?,order_tracking,order_tracking:22
+please cancel my order TP-100212,order_action,order_action:1
+"Hi there - The kettle sparked and tripped my electrics, could have killed someone",escalation,escalation:8
+"Hello, can i use two discount codes",policy_question,policy_question:10
+hey can i use two discount codes,policy_question,policy_question:10
+where is my ordr TP-100205,order_tracking,order_tracking:0
+"my delivary is late, ordr TP-100527",order_tracking,order_tracking:17
+is the linen duvet cover suitable for a king size bed,product_question,product_question:13
+ok cheers,chit_chat,chit_chat:18
+"Hi, ok",chit_chat,chit_chat:18
+what wattage is the wine glasses,product_question,product_question:18
+"Hello, the kettle sparked and tripped my electrics, could have killed someone",escalation,escalation:8
+"Hi, can i use two discount codes",policy_question,policy_question:10
+hey put me through to ur complaints department,escalation,escalation:17
+hey is the sideboard suitable for a king size bed,product_question,product_question:13
+where is my oder TP-100513,order_tracking,order_tracking:0
+who made you x,chit_chat,chit_chat:11
+is the bath towel set suitable for a king size bed,product_question,product_question:13
+"i was charged twice for TP-100576, can you refund one",order_action,order_action:13
+Please cancell my order TP-100548,order_action,order_action:1
+how do i send back my bath towel set? order tp-100352,order_action,order_action:5
+what wattage is the storage ottoman x,product_question,product_question:18
+the kettle caught fire in my kitchen,escalation,escalation:3
+when is the knife block i ordered going to arrive?,order_tracking,order_tracking:22
+how do i send back my bedside table? order TP-100415,order_action,order_action:5
+when is the non-stick saucepan set I ordered going to arrive,order_tracking,order_tracking:22
+how do pine points work thanks,policy_question,policy_question:9
+"i was charged twice for TP-100212, can you refund one",order_action,order_action:13
+do you accept Klarna,policy_question,policy_question:4
+hey ok,chit_chat,chit_chat:18
+how do i send back my coffee mugs? order tp-100492,order_action,order_action:5
+Hi there - can i use two discount codes,policy_question,policy_question:10
+put me through to ur complaints department,escalation,escalation:17
+How do i send back my cast iron casserole? order TP-100569,order_action,order_action:5
+"Hello, do you accept google pay",policy_question,policy_question:4
+"Hello, ok",chit_chat,chit_chat:18
+how much is the pasta bowls,product_question,product_question:4
+do u accept a gift card,policy_question,policy_question:4
+the storage ottoman caught fire in my kitchen,escalation,escalation:3
+how should i season a cast iron pan,product_question,product_question:17
+"My dilivery is late, oder TP-100387",order_tracking,order_tracking:17
+Hi there - Ok cheers,chit_chat,chit_chat:18
+"Hi, Who made u",chit_chat,chit_chat:11
+"i was charged twice for TP-100457, can you refund one",order_action,order_action:13
+please cancel my order TP-100590,order_action,order_action:1
+"Hi, what wattage is the oak chopping board",product_question,product_question:18
+how much is the linen duvet cover,product_question,product_question:4
+plz cancell my order tp-100464,order_action,order_action:1
+"The kettle sparked and tripped my electrics, could have killed someone asap",escalation,escalation:8
+where is my order tp-100576,order_tracking,order_tracking:0
+how do i send back my kettle? order tp-100443,order_action,order_action:5
+Hi there - What wattage is the bamboo bath mat,product_question,product_question:18
+do you accept PayPal,policy_question,policy_question:4
+how do pine points work,policy_question,policy_question:9
+"Hello, who made you",chit_chat,chit_chat:11
+hey hello there,chit_chat,chit_chat:1
+hey do you accept google pay x,policy_question,policy_question:4
+where is my order tp-100457,order_tracking,order_tracking:0
+when is the pasta bowls I ordered going to arrive,order_tracking,order_tracking:22
+The soy candle caught fire in my kitchen,escalation,escalation:3
+ok,chit_chat,chit_chat:18
+where is my order TP-100233,order_tracking,order_tracking:0
+"my delivery is late, order tp-100142",order_tracking,order_tracking:17
+how do i send back my storage ottoman? order TP-100485,order_action,order_action:5
+is the kettle suitable for a king size bed,product_question,product_question:13
+hello there asap,chit_chat,chit_chat:1
+when is the linen duvet cover I ordered going to arrive?,order_tracking,order_tracking:22
+the pine pro wok caught fire in my kitchen,escalation,escalation:3
+do you accept amex,policy_question,policy_question:4
+"my delivery is late, order TP-100583",order_tracking,order_tracking:17
+what wattage is the reed diffuser thanks,product_question,product_question:18
+how much is the sideboard,product_question,product_question:4
+who made you asap,chit_chat,chit_chat:11
+please cancell my ordr tp-100170,order_action,order_action:1
+the table lamp caught fire in my kitchen,escalation,escalation:3
+please cancel my order TP-100198,order_action,order_action:1
+the oak chopping board caught fire in my kitchen,escalation,escalation:3
+how much is the wine glasses,product_question,product_question:4
+who made u,chit_chat,chit_chat:11
+is the coffee mugs suitable for a king size bed,product_question,product_question:13
+how much is the bamboo bath mat,product_question,product_question:4
+can I use two discount codes asap,policy_question,policy_question:10
+please cancel my order TP-100513,order_action,order_action:1
+How much is the toaster,product_question,product_question:4
+Hi there - how do pine points work,policy_question,policy_question:9
+"i was charged twice for tp-100492, can you refund one",order_action,order_action:13
+do u accept apple pay,policy_question,policy_question:4
+put me through to ur complaints department x,escalation,escalation:17
+"Hi, the oak chopping board caught fire in my kitchen",escalation,escalation:3
+where is my order tp-100121,order_tracking,order_tracking:0
+Hi there - is the bedside table suitable for a king size bed,product_question,product_question:13
+Hi there - hello there cheers,chit_chat,chit_chat:1
+ok x,chit_chat,chit_chat:18
+"i was charged twice for TP-100205, can you refund one",order_action,order_action:13
+Hi there - who made you,chit_chat,chit_chat:11
+"my delivery is late, order TP-100429",order_tracking,order_tracking:17
+whats the difference between your pine pro pans and the normal ones,product_question,product_question:12
+Hi there - hello there,chit_chat,chit_chat:1
+Put me through to your complaints department,escalation,escalation:17
+do u accept Amex,policy_question,policy_question:4
+the linen duvet cover caught fire in my kitchen,escalation,escalation:3
+Do you accept Apple Pay,policy_question,policy_question:4
+"Hi, is the linen duvet cover suitable for a king size bed",product_question,product_question:13
+put me through to your complaints department thanks,escalation,escalation:17
+"Hello, who made u",chit_chat,chit_chat:11
+"my delivery is late, oder TP-100366",order_tracking,order_tracking:17
+what wattage is the sideboard,product_question,product_question:18
+the coffee mugs caught fire in my kitchen,escalation,escalation:3
+when is the throw blanket i ordered going to arrive,order_tracking,order_tracking:22
+do you accept google pay,policy_question,policy_question:4
+"The kettle sparked and tripped my electrics, could have killed someone",escalation,escalation:8

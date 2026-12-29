@@ -1,0 +1,76 @@
+step,date,model,settings,split,metric,score,notes
+fine-tuning,2026-11-26,Qwen2.5-1.5B-Instruct,"zero-shot, 4-bit",handwritten,accuracy,0.4667,"Date is the Git commit date; source finetune_results.json; run by the caderal-ops project, not repeated here"
+fine-tuning,2026-11-26,Qwen2.5-1.5B-Instruct,"zero-shot, 4-bit",handwritten,macro_f1,0.3920,"Date is the Git commit date; source finetune_results.json; run by the caderal-ops project, not repeated here"
+fine-tuning,2026-11-26,Qwen2.5-1.5B + LoRA,"r=16, alpha=16, lr=2e-4, batch=16, epochs=2, seed=42",handwritten,accuracy,0.9500,"114 of 120 correct; trained in 3.1 min on a T4; date is the Git commit date; run by the caderal-ops project, not repeated here"
+fine-tuning,2026-11-26,Qwen2.5-1.5B + LoRA,"r=16, alpha=16, lr=2e-4, batch=16, epochs=2, seed=42",handwritten,macro_f1,0.9479,"Date is the Git commit date; source finetune_results.json; run by the caderal-ops project, not repeated here"
+system test,2026-11-26,Full multi-agent system,62 end-to-end cases,system test cases,pass_rate,0.9194,"57 of 62 passed; source evals/history.jsonl; run by the caderal-ops project, not repeated here"
+3.2,2026-12-29,Logistic regression,n_chars capped,validation,macro_f1,0.6937,
+3.2,2026-12-29,Logistic regression,n_chars not_capped,validation,macro_f1,0.6890,
+3.4,2026-12-29,Logistic regression,text only,validation,macro_f1,0.6344,
+3.4,2026-12-29,Logistic regression,text + new features,validation,macro_f1,0.6890,
+3.4,2026-12-29,Logistic regression,text + new features + length bands,validation,macro_f1,0.6826,
+3.4,2026-12-29,Logistic regression,new features only,validation,macro_f1,0.5072,
+3.6,2026-12-29,Logistic regression,LEAK: same templates in both folds,5-fold CV,macro_f1,0.9677,
+3.6,2026-12-29,Logistic regression,no leak: folds split by template,5-fold CV,macro_f1,0.6477,
+4.1,2026-12-29,Most frequent class,always predicts policy_question,original project validation,accuracy,0.1333,Calculated from the label counts (16 of 120); split used by the caderal-ops project
+4.1,2026-12-29,Most frequent class,always predicts policy_question,original project test,accuracy,0.1667,Calculated from the label counts (20 of 120); split used by the caderal-ops project
+4.1,2026-12-29,Dummy (most frequent class),order_action,validation,accuracy,0.1852,
+4.1,2026-12-29,Dummy (most frequent class),order_action,validation,macro_f1,0.0521,
+4.1,2026-12-29,Dummy (most frequent class),refitted in each fold,5-fold CV,accuracy,0.0793,
+4.1,2026-12-29,Dummy (most frequent class),refitted in each fold,5-fold CV,macro_f1,0.0238,
+4.6,2026-12-29,Logistic regression (numpy),C=1,validation,accuracy,0.7099,
+4.6,2026-12-29,Logistic regression (numpy),C=1,validation,macro_f1,0.6890,
+4.6,2026-12-29,Logistic regression (sklearn),C=1,validation,accuracy,0.7099,
+4.6,2026-12-29,Logistic regression (sklearn),C=1,validation,macro_f1,0.6890,
+5.1,2026-12-29,Logistic regression,"C=1, full pipeline",validation,accuracy,0.7099,
+5.1,2026-12-29,Logistic regression,"C=1, full pipeline",validation,macro_f1,0.6890,
+5.3,2026-12-29,Logistic regression,"C=0.01, ngrams 1-1",validation,macro_f1,0.5360,
+5.3,2026-12-29,Logistic regression,"C=0.1, ngrams 1-1",validation,macro_f1,0.6062,
+5.3,2026-12-29,Logistic regression,"C=1, ngrams 1-1",validation,macro_f1,0.7139,
+5.3,2026-12-29,Logistic regression,"C=10, ngrams 1-1",validation,macro_f1,0.7796,
+5.3,2026-12-29,Logistic regression,"C=100, ngrams 1-1",validation,macro_f1,0.7290,
+5.3,2026-12-29,Logistic regression,"C=0.01, ngrams 1-2",validation,macro_f1,0.5130,
+5.3,2026-12-29,Logistic regression,"C=0.1, ngrams 1-2",validation,macro_f1,0.5810,
+5.3,2026-12-29,Logistic regression,"C=1, ngrams 1-2",validation,macro_f1,0.6890,
+5.3,2026-12-29,Logistic regression,"C=10, ngrams 1-2",validation,macro_f1,0.7117,
+5.3,2026-12-29,Logistic regression,"C=100, ngrams 1-2",validation,macro_f1,0.6857,
+6.1,2026-12-29,Logistic regression,C=1,validation,macro_f1,0.6890,
+6.1,2026-12-29,Logistic regression,C=1,5-fold CV,macro_f1,0.6477,sd 0.0460
+6.3,2026-12-29,Logistic regression,"grid search: {'model__C': 30, 'prep__text__ngram_range': (1, 1)}",5-fold CV,macro_f1,0.6901,12 settings in 7 s
+6.3,2026-12-29,Logistic regression,"random search: {'model__C': 21.65988248422518, 'prep__text__min_df': 1, 'prep__text__ngram_range': (1, 1)}",5-fold CV,macro_f1,0.6874,12 settings in 9 s
+6.4,2026-12-29,Logistic regression,preprocessing fitted OUTSIDE the pipeline (leak),5-fold CV,macro_f1,0.6853,
+6.4,2026-12-29,Logistic regression,"tuned, inside the pipeline",5-fold CV,macro_f1,0.6901,
+6.4,2026-12-29,Logistic regression,tuned,validation,accuracy,0.7840,settings were chosen using these rows too
+6.4,2026-12-29,Logistic regression,tuned,validation,macro_f1,0.7808,settings were chosen using these rows too
+6.4,2026-12-29,Logistic regression,tuned,5-fold CV,accuracy,0.7176,
+7.2,2026-12-29,Logistic regression,text only,validation,macro_f1,0.6344,
+7.2,2026-12-29,Logistic regression,text + cluster label (k=8),validation,macro_f1,0.5786,
+7.3,2026-12-29,Logistic regression,"PCA, 226 components (90% of variance)",validation,macro_f1,0.6344,
+8.1,2026-12-29,Keras network 64-32,"dropout 0, lr 0.001",validation,accuracy,0.7099,
+8.1,2026-12-29,Keras network 64-32,"dropout 0, lr 0.001",validation,macro_f1,0.7137,
+8.2,2026-12-29,Keras network 64-32,"dropout 0.0, lr 0.001",validation,macro_f1,0.7137,
+8.2,2026-12-29,Keras network 64-32,"dropout 0.5, lr 0.001",validation,macro_f1,0.7199,
+8.2,2026-12-29,Keras network 64-32,"dropout 0.3, lr 0.0001",validation,macro_f1,0.7186,
+8.2,2026-12-29,Keras network 64-32,"dropout 0.3, lr 0.001",validation,macro_f1,0.7320,
+8.2,2026-12-29,Keras network 64-32,"dropout 0.3, lr 0.01",validation,macro_f1,0.7103,
+8.3,2026-12-29,PyTorch network 64-32,"dropout 0, lr 0.001",validation,accuracy,0.5988,
+8.3,2026-12-29,PyTorch network 64-32,"dropout 0, lr 0.001",validation,macro_f1,0.5993,
+8.3,2026-12-29,PyTorch network 64-32,mean of seeds 0 to 4,validation,macro_f1,0.6625,"lowest 0.608, highest 0.696"
+8.7,2026-12-29,CNN (2 conv layers),"25000 images, 6 epochs, best kept",Fashion-MNIST validation,accuracy,0.9222,7.2 s per epoch on CPU
+8.9,2026-12-29,CNN (2 conv layers),5000 images,Fashion-MNIST validation,accuracy,0.8982,
+8.9,2026-12-29,"ResNet18, frozen, new last layer","5000 images, 96x96",Fashion-MNIST validation,accuracy,0.8892,
+8.10,2026-12-29,cnn_full,chosen on validation,Fashion-MNIST test,accuracy,0.9228,
+8.10,2026-12-29,cnn_small,chosen on validation,Fashion-MNIST test,accuracy,0.8972,
+8.10,2026-12-29,resnet_small,chosen on validation,Fashion-MNIST test,accuracy,0.8904,
+9.1,2026-12-29,Dummy (most frequent class),chosen before testing,test,accuracy,0.1812,
+9.1,2026-12-29,Dummy (most frequent class),chosen before testing,test,macro_f1,0.0511,
+9.1,2026-12-29,Logistic regression (final),chosen before testing,test,accuracy,0.6913,
+9.1,2026-12-29,Logistic regression (final),chosen before testing,test,macro_f1,0.6825,
+9.1,2026-12-29,PyTorch network 64-32,chosen before testing,test,accuracy,0.6577,
+9.1,2026-12-29,PyTorch network 64-32,chosen before testing,test,macro_f1,0.6354,
+9.1,2026-12-29,Dummy (most frequent class),chosen before testing,handwritten,accuracy,0.1667,
+9.1,2026-12-29,Dummy (most frequent class),chosen before testing,handwritten,macro_f1,0.0476,
+9.1,2026-12-29,Logistic regression (final),chosen before testing,handwritten,accuracy,0.6000,
+9.1,2026-12-29,Logistic regression (final),chosen before testing,handwritten,macro_f1,0.5938,
+9.1,2026-12-29,PyTorch network 64-32,chosen before testing,handwritten,accuracy,0.6083,
+9.1,2026-12-29,PyTorch network 64-32,chosen before testing,handwritten,macro_f1,0.6149,

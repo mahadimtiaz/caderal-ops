@@ -1,0 +1,163 @@
+text,label,template
+are you a robot? cheers,chit_chat,chit_chat:5
+the throw blanket glass shattered and cut my daughter,escalation,escalation:11
+i'm furious. you charged me 4 days ago and ignored 4 emails thanks,escalation,escalation:13
+"My bath towel set has a crack in it, want my money back",order_action,order_action:18
+what's the last ordr date for christmas,policy_question,policy_question:13
+"my non-stick saucepan set has a crack in it, want my money back",order_action,order_action:18
+"Hello, do you price match",policy_question,policy_question:14
+i want a refund for order TP-100233,order_action,order_action:0
+do u have a shop i can visit,policy_question,policy_question:8
+"Hi, Thanks so much!",chit_chat,chit_chat:2
+"my non-stick saucepan set hasnt arrived yet, oder tp-100107",order_tracking,order_tracking:2
+how much is delivery,policy_question,policy_question:0
+Has TP-100590 been dispatched,order_tracking,order_tracking:16
+when will the storage ottoman be back in stock,product_question,product_question:7
+has TP-100485 been dispatched,order_tracking,order_tracking:16
+i want a refund for order tp-100492,order_action,order_action:0
+thanks so much!,chit_chat,chit_chat:2
+Hi there - Do you price match,policy_question,policy_question:14
+do you have a shop i can visit thanks,policy_question,policy_question:8
+has tp-100275 been dispatched,order_tracking,order_tracking:16
+when will the pillow be back in stock,product_question,product_question:7
+tracking for tp-100380 hasn't updated in 4 days,order_tracking,order_tracking:4
+has TP-100408 been dispatched,order_tracking,order_tracking:16
+tracking for TP-100471 hasn't updated in two weeks,order_tracking,order_tracking:4
+please refund the delivery charge on TP-100338,order_action,order_action:12
+what's the weather like in leeds asap,chit_chat,chit_chat:6
+what's the last order date for christmas thanks,policy_question,policy_question:13
+what colours does the knife block come in,product_question,product_question:8
+"Hi, I'll be leaving a 1 star review everywhere unless you fix this x",escalation,escalation:16
+what's the last order date for christmas asap,policy_question,policy_question:13
+i'm furious. u charged me two weeks ago and ignored 4 emails,escalation,escalation:13
+can the cast iron casserole go in the oven,product_question,product_question:6
+can the stoneware dinner set go in the oven,product_question,product_question:6
+"Hi, what's the weather like in leeds",chit_chat,chit_chat:6
+tracking for TP-100583 hasn't updated in 3,order_tracking,order_tracking:4
+the soy candle glass shattered and cut my daughter,escalation,escalation:11
+"wrong item sent, i ordered a storage ottoman. order TP-100170",order_action,order_action:15
+i want a refund for order TP-100338,order_action,order_action:0
+can the bedside table go in the oven,product_question,product_question:6
+what's the last oder date for christmas,policy_question,policy_question:13
+i want a refnd for ordr TP-100198,order_action,order_action:0
+the king size fitted sheet glass shattered and cut my daughter,escalation,escalation:11
+"Hello, what colours does the Pine Pro wok come in",product_question,product_question:8
+Hi there - do you have a shop i can visit,policy_question,policy_question:8
+Hi there - i'll be leaving a 1 star review everywhere unless you fix this,escalation,escalation:16
+"my pillow has a crack in it, want my money back",order_action,order_action:18
+can the soy candle go in the oven x,product_question,product_question:6
+hey has tp-100107 been dispatched,order_tracking,order_tracking:16
+what's the weather like in leeds,chit_chat,chit_chat:6
+Can the bedside table go in the oven asap,product_question,product_question:6
+the kettle glass shattered and cut my daughter,escalation,escalation:11
+has TP-100331 been dispatched,order_tracking,order_tracking:16
+When will the Pine Pro wok be back in stock,product_question,product_question:7
+do you have a shop i can visit,policy_question,policy_question:8
+has tp-100513 been dispatched,order_tracking,order_tracking:16
+I want a refund for oder TP-100555,order_action,order_action:0
+can the pillow go in the oven,product_question,product_question:6
+"Hello, are you a robot",chit_chat,chit_chat:5
+the sideboard glass shattered and cut my daughter,escalation,escalation:11
+"wrong item sent, i ordered a storage ottoman. order tp-100569",order_action,order_action:15
+"my wine glasses hasnt arrived yet, order tp-100226",order_tracking,order_tracking:2
+the stoneware dinner set glass shattered and cut my daughter,escalation,escalation:11
+"hey my oak chopping board has a crack in it, want my money back",order_action,order_action:18
+i'm furious. you charged me a week ago and ignored 4 emails,escalation,escalation:13
+the linen duvet cover glass shattered and cut my daughter,escalation,escalation:11
+when will the linen duvet cover be back in stock,product_question,product_question:7
+tracking for TP-100464 hasn't updated in 5,order_tracking,order_tracking:4
+"Hello, do you price match asap",policy_question,policy_question:14
+i'm furious. you charged me 4 days ago and ignored 4 emails,escalation,escalation:13
+"my table lamp hasnt arrived yet, order tp-100205",order_tracking,order_tracking:2
+i'm furious. you charged me 5 ago and ignored 4 emails,escalation,escalation:13
+"Hi, the wine glasses glass shattered and cut my daughter",escalation,escalation:11
+what colours does the oak chopping board come in,product_question,product_question:8
+i want a refnd for ordr TP-100548,order_action,order_action:0
+How much is dilivery,policy_question,policy_question:0
+"wrong item sent, i ordered a throw blanket. order tp-100170",order_action,order_action:15
+i want a refund for oder tp-100527,order_action,order_action:0
+"Hi, are you a robot?",chit_chat,chit_chat:5
+has tp-100555 been dispatched,order_tracking,order_tracking:16
+"my toaster hasnt arrived yet, order TP-100583",order_tracking,order_tracking:2
+i'm furious. you charged me 10 days ago and ignored 4 emails,escalation,escalation:13
+what colours does the king size fitted sheet come in,product_question,product_question:8
+please refund the delivery charge on tp-100128,order_action,order_action:12
+What's the last order date for christmas cheers,policy_question,policy_question:13
+the bamboo bath mat glass shattered and cut my daughter,escalation,escalation:11
+Hi there - what's the weather like in leeds,chit_chat,chit_chat:6
+the toaster glass shattered and cut my daughter,escalation,escalation:11
+please refnd the dilivery charge on TP-100121 asap,order_action,order_action:12
+Hi there - the pasta bowls glass shattered and cut my daughter,escalation,escalation:11
+can the coffee mugs go in the oven,product_question,product_question:6
+when will the bath towel set be back in stock,product_question,product_question:7
+please refund the delivery charge on TP-100506,order_action,order_action:12
+the Pine Pro wok glass shattered and cut my daughter,escalation,escalation:11
+the wine glasses glass shattered and cut my daughter,escalation,escalation:11
+The bath towel set glass shattered and cut my daughter,escalation,escalation:11
+what colours does the stoneware dinner set come in,product_question,product_question:8
+Hi there - are you a robot?,chit_chat,chit_chat:5
+what's the weather like in leeds x,chit_chat,chit_chat:6
+"Hello, what's the weather like in leeds",chit_chat,chit_chat:6
+"my bedside table has a crack in it, want my money back",order_action,order_action:18
+tracking for TP-100443 hasn't updated in a week,order_tracking,order_tracking:4
+the oak chopping board glass shattered and cut my daughter,escalation,escalation:11
+i'll be leaving a 1 star review everywhere unless you fix this thanks,escalation,escalation:16
+"Hello, thanks so much!",chit_chat,chit_chat:2
+"wrong item sent, i ordered a sideboard. order TP-100219",order_action,order_action:15
+"my reed diffuser has a crack in it, want my money back",order_action,order_action:18
+what colours does the throw blanket come in,product_question,product_question:8
+Can the reed diffuser go in the oven,product_question,product_question:6
+plz refund the delivery charge on TP-100296,order_action,order_action:12
+"my linen duvet cover has a crack in it, want my money back cheers",order_action,order_action:18
+has TP-100156 been dispatched,order_tracking,order_tracking:16
+please refund the delivery charge on TP-100569,order_action,order_action:12
+what colours does the soy candle come in,product_question,product_question:8
+i'm furious. you charged me 3 ago and ignored 4 emails,escalation,escalation:13
+the coffee mugs glass shattered and cut my daughter,escalation,escalation:11
+hey do you have a shop i can visit,policy_question,policy_question:8
+what's the last order date for christmas,policy_question,policy_question:13
+thanks so much cheers,chit_chat,chit_chat:2
+are u a robot?,chit_chat,chit_chat:5
+do u price match,policy_question,policy_question:14
+"my bedside table hasnt arrived yet, order tp-100401",order_tracking,order_tracking:2
+i'm furious. u charged me 5 ago and ignored 4 emails,escalation,escalation:13
+"my reed diffuser hasnt arrived yet, order TP-100268",order_tracking,order_tracking:2
+when will the knife block be back in stock,product_question,product_question:7
+Hi there - the cast iron casserole glass shattered and cut my daughter,escalation,escalation:11
+"my linen duvet cover hasnt arrived yet, order tp-100296",order_tracking,order_tracking:2
+hey has TP-100233 been dispatched,order_tracking,order_tracking:16
+please refund the delivery charge on TP-100191,order_action,order_action:12
+can the oak chopping board go in the oven x,product_question,product_question:6
+are you a robot?,chit_chat,chit_chat:5
+the Pine Pro frying pan glass shattered and cut my daughter,escalation,escalation:11
+Hi there - are u a robot?,chit_chat,chit_chat:5
+what colours does the storage ottoman come in,product_question,product_question:8
+Hi there - pls refund the delivery charge on tp-100429,order_action,order_action:12
+i'll be leaving a 1 star review everywhere unless u fix this,escalation,escalation:16
+"wrong item sent, i ordered a table lamp. order TP-100429",order_action,order_action:15
+Hi there - Thanks so much!,chit_chat,chit_chat:2
+can the king size fitted sheet go in the oven,product_question,product_question:6
+"wrong item sent, i ordered a stoneware dinner set. order TP-100198",order_action,order_action:15
+Hi there - how much is dilivery,policy_question,policy_question:0
+"my non-stick saucepan set hasnt arrived yet, order tp-100387",order_tracking,order_tracking:2
+when will the kettle be back in stock,product_question,product_question:7
+hey thanks so much,chit_chat,chit_chat:2
+The non-stick saucepan set glass shattered and cut my daughter,escalation,escalation:11
+"my oak chopping board has a crack in it, want my money back",order_action,order_action:18
+hey what's the weather like in leeds,chit_chat,chit_chat:6
+"my oak chopping board hasnt arrived yet, order tp-100254",order_tracking,order_tracking:2
+please refund the delivery charge on TP-100366,order_action,order_action:12
+i'm furious. you charged me two weeks ago and ignored 4 emails,escalation,escalation:13
+Hi there - What's the last order date for christmas,policy_question,policy_question:13
+how much is delivary,policy_question,policy_question:0
+the reed diffuser glass shattered and cut my daughter,escalation,escalation:11
+do you price match,policy_question,policy_question:14
+can the wine glasses go in the oven,product_question,product_question:6
+"Hi, the oak chopping board glass shattered and cut my daughter",escalation,escalation:11
+are u a robot thanks,chit_chat,chit_chat:5
+has TP-100345 been dispatched,order_tracking,order_tracking:16
+when will the stoneware dinner set be back in stock,product_question,product_question:7
+i'll be leaving a 1 star review everywhere unless you fix this,escalation,escalation:16
+tracking for TP-100282 hasn't updated in 4 days,order_tracking,order_tracking:4
+"Hello, do you have a shop i can visit",policy_question,policy_question:8
+"Hi, How much is delivery",policy_question,policy_question:0

@@ -1,0 +1,258 @@
+{
+ "test": {
+  "rows": 149,
+  "final": {
+   "accuracy": 0.6912751677852349,
+   "macro_f1": 0.6825390112718659
+  },
+  "dummy": {
+   "accuracy": 0.18120805369127516,
+   "macro_f1": 0.05113636363636364
+  },
+  "network": {
+   "accuracy": 0.6577181208053692,
+   "macro_f1": 0.6353718212397168
+  },
+  "recall": {
+   "order_tracking": 0.68,
+   "order_action": 0.2962962962962963,
+   "product_question": 0.9,
+   "policy_question": 1.0,
+   "escalation": 0.3333333333333333,
+   "chit_chat": 1.0
+  },
+  "precision": {
+   "order_tracking": 0.4722222222222222,
+   "order_action": 0.42105263157894735,
+   "product_question": 0.7714285714285715,
+   "policy_question": 0.8636363636363636,
+   "escalation": 0.6153846153846154,
+   "chit_chat": 1.0
+  },
+  "by_length": {
+   "1-5 words": [
+    52,
+    0.8269230769230769
+   ],
+   "6-10 words": [
+    82,
+    0.6341463414634146
+   ],
+   "11+ words": [
+    15,
+    0.5333333333333333
+   ]
+  },
+  "wrong": 46,
+  "worst": [
+   [
+    "whats the difference between your pine pro pans and the normal ones",
+    "product_question",
+    "escalation",
+    0.9084883901012969
+   ],
+   [
+    "whats the difference between ur pine pro pans and the normal ones",
+    "product_question",
+    "escalation",
+    0.8478153638568614
+   ],
+   [
+    "how do i send back my toaster? order TP-100436",
+    "order_action",
+    "order_tracking",
+    0.8411469711914982
+   ],
+   [
+    "Hi, the knife block caught fire in my kitchen",
+    "escalation",
+    "product_question",
+    0.8385078170596287
+   ],
+   [
+    "please cancel my order tp-100457",
+    "order_action",
+    "order_tracking",
+    0.8310611424897135
+   ],
+   [
+    "how do i send back my kettle? order tp-100443",
+    "order_action",
+    "order_tracking",
+    0.8143536726116564
+   ],
+   [
+    "please cancel my order TP-100212",
+    "order_action",
+    "order_tracking",
+    0.7958975468295596
+   ],
+   [
+    "please cancel my order TP-100590",
+    "order_action",
+    "order_tracking",
+    0.7500097176021788
+   ]
+  ],
+  "pairs": [
+   [
+    "order_action",
+    "order_tracking",
+    19
+   ],
+   [
+    "escalation",
+    "order_action",
+    11
+   ],
+   [
+    "order_tracking",
+    "product_question",
+    5
+   ],
+   [
+    "escalation",
+    "product_question",
+    3
+   ],
+   [
+    "order_tracking",
+    "escalation",
+    3
+   ],
+   [
+    "escalation",
+    "policy_question",
+    2
+   ]
+  ]
+ },
+ "handwritten": {
+  "rows": 120,
+  "final": {
+   "accuracy": 0.6,
+   "macro_f1": 0.5938406187775406
+  },
+  "dummy": {
+   "accuracy": 0.16666666666666666,
+   "macro_f1": 0.047619047619047616
+  },
+  "network": {
+   "accuracy": 0.6083333333333333,
+   "macro_f1": 0.6149120144403163
+  },
+  "recall": {
+   "order_tracking": 0.3,
+   "order_action": 0.45,
+   "product_question": 0.6,
+   "policy_question": 0.6,
+   "escalation": 0.8,
+   "chit_chat": 0.85
+  },
+  "precision": {
+   "order_tracking": 0.6,
+   "order_action": 0.5625,
+   "product_question": 0.75,
+   "policy_question": 0.631578947368421,
+   "escalation": 0.42105263157894735,
+   "chit_chat": 0.8095238095238095
+  },
+  "by_length": {
+   "1-5 words": [
+    26,
+    0.6923076923076923
+   ],
+   "6-10 words": [
+    54,
+    0.7407407407407407
+   ],
+   "11+ words": [
+    40,
+    0.35
+   ]
+  },
+  "wrong": 48,
+  "worst": [
+   [
+    "Does Black Friday include the Pine Pro range?",
+    "policy_question",
+    "product_question",
+    0.9942566796168308
+   ],
+   [
+    "Ordered a gift for my mum's birthday on Friday - will it make it by then? It's already been sent I think",
+    "order_tracking",
+    "escalation",
+    0.9915169505654888
+   ],
+   [
+    "parcel marked as delivered at 2pm, I've been in all day and nothing came",
+    "order_tracking",
+    "escalation",
+    0.990756204956967
+   ],
+   [
+    "Can I use Klarna on a \u00a320 order?",
+    "policy_question",
+    "order_tracking",
+    0.9894557758564584
+   ],
+   [
+    "Morning! Just wondering if my bits have been posted yet? Ordered Sunday night",
+    "order_tracking",
+    "escalation",
+    0.988653406237279
+   ],
+   [
+    "Moved house last week, can my order go to the new place instead? 3 Rose Court, Leeds LS6 2AB",
+    "order_action",
+    "escalation",
+    0.9785145371737195
+   ],
+   [
+    "the DPD app says my parcel is with a neighbour but which one lol",
+    "order_tracking",
+    "escalation",
+    0.9775596649492363
+   ],
+   [
+    "manager please. now.",
+    "escalation",
+    "chit_chat",
+    0.9728785878512676
+   ]
+  ],
+  "pairs": [
+   [
+    "order_action",
+    "escalation",
+    10
+   ],
+   [
+    "order_tracking",
+    "escalation",
+    9
+   ],
+   [
+    "policy_question",
+    "product_question",
+    3
+   ],
+   [
+    "order_tracking",
+    "order_action",
+    3
+   ],
+   [
+    "product_question",
+    "policy_question",
+    3
+   ],
+   [
+    "product_question",
+    "order_action",
+    2
+   ]
+  ]
+ }
+}

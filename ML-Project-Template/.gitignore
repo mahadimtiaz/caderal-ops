@@ -1,0 +1,17 @@
+# Virtual environment: add your own folder name (it is named with your roll number)
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+# Large data files and checkpoints: add your own, for example
+# data/raw/
+# models/checkpoints/
+data/raw/
+results_quick/
+results/tensorboard/
+.DS_Store
+results/.lock
+_blank_originals/
+*.mov
+*.mp4

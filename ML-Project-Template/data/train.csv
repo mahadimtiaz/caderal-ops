@@ -1,0 +1,755 @@
+text,label,template
+"i'm doing a chargeback with my bank, you're useless cheers",escalation,escalation:2
+can i swap the knife block for a different colour,order_action,order_action:16
+good morning,chit_chat,chit_chat:4
+"Hi, it's been 3 since I ordered, where's my stuff cheers",order_tracking,order_tracking:15
+"can u update my address for ordr TP-100541 to 14 Mill Road, York",order_action,order_action:9
+How long does the Pine Pro wok candle burn for,product_question,product_question:10
+perfect thanks thanks,chit_chat,chit_chat:19
+"Hello, lovely, appreciate it",chit_chat,chit_chat:14
+Do you have the coffee mugs in stock? thanks,product_question,product_question:2
+"your bath towel set burned my hand, this is dangerous",escalation,escalation:4
+"my cast iron casserole is faulty, can you replace it? tp-100317 cheers",order_action,order_action:8
+is the storage ottoman dishwasher safe?,product_question,product_question:0
+"Hello, test",chit_chat,chit_chat:21
+can you help me with my maths homework thanks,chit_chat,chit_chat:16
+"i returned my storage ottoman 10 days ago, where's my refund?",order_action,order_action:14
+Hi there - can you check on my order please,order_tracking,order_tracking:20
+"this is ridiculous, third time i've contacted you about tp-100128. i want a manager now",escalation,escalation:0
+hey where is my order?? two weeks and nothing. worst company ever asap,escalation,escalation:9
+did you send my order yet? number TP-100394,order_tracking,order_tracking:12
+the bamboo bath mat smelled of burning plastic and smoked x,escalation,escalation:18
+absolutely disgusting service. never shopping here again. sort TP-100436 out or i'll post everywhere,escalation,escalation:6
+How do i clean my pillow,product_question,product_question:9
+hiya,chit_chat,chit_chat:20
+where is my order?? 4 days and nothing. worst company ever x,escalation,escalation:9
+absolutely disgusting service. never shopping here again. sort TP-100527 out or i'll post everywhere,escalation,escalation:6
+My parcel says delivered but i havent got it,order_tracking,order_tracking:9
+the pillow smelled of burning plastic and smoked,escalation,escalation:18
+can i return the soy candle from TP-100338,order_action,order_action:2
+i need to change the delivery address on tp-100142 asap,order_action,order_action:3
+the bath towel set is missing from my parcel tp-100184,order_action,order_action:20
+the tracking link isnt working for tp-100170,order_tracking,order_tracking:19
+"this is ridiculous, third time I've contacted you about TP-100429. I want a manager NOW",escalation,escalation:0
+"Hi, do you offer student discount",policy_question,policy_question:11
+Is the reed diffuser dishwasher safe?,product_question,product_question:0
+bye cheers,chit_chat,chit_chat:9
+where is my order?? a week and nothing. worst company ever,escalation,escalation:9
+can i get the tracking number for my oder thanks,order_tracking,order_tracking:8
+"Hi, how do i clean my toaster",product_question,product_question:9
+"Hi there - you have stolen my money, i want a full refund immediately or i'm reporting you",escalation,escalation:10
+i'd like to return part of order TP-100170,order_action,order_action:10
+"This is ridiculous, third time I've contacted you about TP-100366. I want a manager NOW",escalation,escalation:0
+can i get the table lamp engraved,product_question,product_question:19
+"Hello, cheers x",chit_chat,chit_chat:7
+"Hello, Hey how are u",chit_chat,chit_chat:12
+does the bath towel set come with a warranty,product_question,product_question:11
+did u send my ordr yet? number TP-100163,order_tracking,order_tracking:12
+how many does the toaster set include,product_question,product_question:20
+"Hi, absolutely disgusting service. never shopping here again. sort tp-100485 out or i'll post everywhere",escalation,escalation:6
+my oder tp-100156 seems stuck at the depot,order_tracking,order_tracking:21
+Hi there - can you help me with my maths homework,chit_chat,chit_chat:16
+cheers cheers,chit_chat,chit_chat:7
+do you have the storage ottoman in stock?,product_question,product_question:2
+what size is the cast iron casserole,product_question,product_question:1
+"thank you, that's all",chit_chat,chit_chat:3
+I ordered a oak chopping board two weeks ago and nothing yet,order_tracking,order_tracking:6
+has my order shipped? its TP-100478 cheers,order_tracking,order_tracking:3
+how do i clean my stoneware dinner set,product_question,product_question:9
+can you check on my order please,order_tracking,order_tracking:20
+what's your warranty on furniture,policy_question,policy_question:20
+"the bedside table came damaged in the box, order tp-100184",order_action,order_action:11
+"my Pine Pro frying pan is faulty, can you replace it? TP-100310",order_action,order_action:8
+can you check on my order pls,order_tracking,order_tracking:20
+estimated delivery date for tp-100506?,order_tracking,order_tracking:14
+"it's been 4 days since i ordered, where's my stuff",order_tracking,order_tracking:15
+I want to exchange my bath towel set,order_action,order_action:21
+do you deliver to germany,policy_question,policy_question:1
+the Pine Pro wok smelled of burning plastic and smoked,escalation,escalation:18
+"your throw blanket burned my hand, this is dangerous",escalation,escalation:4
+Hi there - did u send my ordr yet? number tp-100506,order_tracking,order_tracking:12
+can i get the pasta bowls engraved,product_question,product_question:19
+what are the dimensions of the Pine Pro wok,product_question,product_question:21
+"refund my bamboo bath mat please, it's not what i expected",order_action,order_action:6
+how do i contact customer service,policy_question,policy_question:16
+The knife block smelled of burning plastic and smoked,escalation,escalation:18
+what's your warranty on furniture thanks,policy_question,policy_question:20
+how long does the pasta bowls candle burn for,product_question,product_question:10
+"hey lovely, appreciate it",chit_chat,chit_chat:14
+did you send my order yet? number TP-100331,order_tracking,order_tracking:12
+absolutely disgusting service. never shopping here again. sort tp-100142 out or i'll post everywhere,escalation,escalation:6
+has my order shipped? its tp-100324,order_tracking,order_tracking:3
+"the kettle came damaged in the box, order TP-100261",order_action,order_action:11
+hey how are u asap,chit_chat,chit_chat:12
+can i swap the bedside table for a different colour,order_action,order_action:16
+did you send my order yet? number tp-100177,order_tracking,order_tracking:12
+what's your name,chit_chat,chit_chat:15
+"my oak chopping board is faulty, can you replace it? TP-100471",order_action,order_action:8
+has my order shipped? its TP-100170,order_tracking,order_tracking:3
+hi,chit_chat,chit_chat:0
+do you sell cast iron casseroles,product_question,product_question:15
+"Hi, is the storage ottoman microwave safe",product_question,product_question:16
+is the king size fitted sheet dishwasher safe?,product_question,product_question:0
+Did you send my oder yet? number TP-100149,order_tracking,order_tracking:12
+Hi there - what's your warranty on furniture,policy_question,policy_question:20
+when will my ordr arrive,order_tracking,order_tracking:5
+"i returned my oak chopping board 5 ago, where's my refund?",order_action,order_action:14
+Did you send my order yet? number TP-100534,order_tracking,order_tracking:12
+do gift cards expire,policy_question,policy_question:15
+"Hi, what's your name",chit_chat,chit_chat:15
+you lot are a joke. I want compensation for my wasted time,escalation,escalation:19
+i'd like to return part of order TP-100569 cheers,order_action,order_action:10
+"Hi, cheers",chit_chat,chit_chat:7
+do u deliver to Spain,policy_question,policy_question:1
+what is your returns policy thanks,policy_question,policy_question:2
+The Pine Pro frying pan smelled of burning plastic and smoked,escalation,escalation:18
+has my order shipped? its tp-100345,order_tracking,order_tracking:3
+Hi there - cheers,chit_chat,chit_chat:7
+"hi, can u tell me where oder TP-100450 is",order_tracking,order_tracking:1
+does the stoneware dinner set come with a warranty,product_question,product_question:11
+cancel tp-100310 i ordered by mistake,order_action,order_action:7
+my ordr TP-100436 seems stuck at the depot,order_tracking,order_tracking:21
+my child swallowed a piece that broke off the soy candle,escalation,escalation:15
+"Hi there - thank you, that's all",chit_chat,chit_chat:3
+do i pay customs if i order to germany,policy_question,policy_question:25
+"Hello, I'm contacting my solicitor about this",escalation,escalation:7
+"Hi, you lot are a joke. I want compensation for my wasted time",escalation,escalation:19
+"Hi, can i pay in instalments",policy_question,policy_question:19
+"Hello, ok great",chit_chat,chit_chat:8
+"Hi, perfect thanks",chit_chat,chit_chat:19
+how long does the table lamp candle burn for,product_question,product_question:10
+is the wine glasses microwave safe,product_question,product_question:16
+do gift cards expire thanks,policy_question,policy_question:15
+how many does the bamboo bath mat set include,product_question,product_question:20
+"Hi, do you deliver on saturdays",policy_question,policy_question:21
+"Hi, It's been 3 since I ordered, where's my stuff",order_tracking,order_tracking:15
+"Hello, how heavy is the linen duvet cover",product_question,product_question:14
+my order tp-100576 seems stuck at the depot,order_tracking,order_tracking:21
+Cancel TP-100387 i ordered by mistake,order_action,order_action:7
+can i get the wine glasses engraved,product_question,product_question:19
+how long do refunds take,policy_question,policy_question:3
+do you sell non-stick saucepan sets,product_question,product_question:15
+my child swallowed a piece that broke off the coffee mugs,escalation,escalation:15
+"This is ridiculous, third time I've contacted you about TP-100401. I want a manager NOW",escalation,escalation:0
+Estimated delivary date for TP-100422?,order_tracking,order_tracking:14
+i want to exchange my table lamp,order_action,order_action:21
+What size is the wine glasses,product_question,product_question:1
+"Hi, i want to speak to a real person not a bot",escalation,escalation:5
+do you sell pillows,product_question,product_question:15
+"can you resend order TP-100422, it never came and i want a replacement",order_action,order_action:22
+hey is the wine glasses induction compatible,product_question,product_question:3
+"Hi, I ordered a Pine Pro frying pan a week ago and nothing yet",order_tracking,order_tracking:6
+"This is a scam, i'm reporting you to action fraud",escalation,escalation:14
+do u offer student discount cheers,policy_question,policy_question:11
+thanks for your help thanks,chit_chat,chit_chat:13
+what size is the stoneware dinner set,product_question,product_question:1
+the toaster is missing from my parcel TP-100436,order_action,order_action:20
+how do i clean my pine pro frying pan,product_question,product_question:9
+"Hi, this is a scam, i'm reporting you to action fraud",escalation,escalation:14
+which courier is delivering TP-100506,order_tracking,order_tracking:13
+what is the cast iron casserole made of,product_question,product_question:5
+"the bath towel set came damaged in the box, order tp-100219",order_action,order_action:11
+the tracking link isnt working for TP-100324,order_tracking,order_tracking:19
+the kettle is missing from my parcel TP-100576,order_action,order_action:20
+"Hello, hi, can u tell me where order tp-100107 is?",order_tracking,order_tracking:1
+the tracking link isnt working for TP-100100,order_tracking,order_tracking:19
+is my coffee mugs on its way,order_tracking,order_tracking:18
+hey do u deliver on saturdays,policy_question,policy_question:21
+i want to exchange my pine pro wok,order_action,order_action:21
+is the king size fitted sheet microwave safe,product_question,product_question:16
+stop my order tp-100387 before it ships,order_action,order_action:17
+is my toaster on its way,order_tracking,order_tracking:18
+"Hello, i want to exchange my throw blanket",order_action,order_action:21
+my oder tp-100254 seems stuck at the depot,order_tracking,order_tracking:21
+hey do u sell cast iron casseroles,product_question,product_question:15
+do you deliver to the Netherlands,policy_question,policy_question:1
+hey what are your opening hours,policy_question,policy_question:7
+hey estimated delivery date for TP-100429?,order_tracking,order_tracking:14
+stop my order tp-100198 before it ships,order_action,order_action:17
+my order TP-100156 seems stuck at the depot,order_tracking,order_tracking:21
+what size is the linen duvet cover,product_question,product_question:1
+estimated delivery date for tp-100303?,order_tracking,order_tracking:14
+"Hello, hi",chit_chat,chit_chat:0
+hey hi,chit_chat,chit_chat:0
+i'd like to return part of order TP-100107,order_action,order_action:10
+is the pine pro wok dishwasher safe?,product_question,product_question:0
+"can you resend order TP-100506, it never came and i want a replacement",order_action,order_action:22
+did u send my oder yet? number TP-100114,order_tracking,order_tracking:12
+what is the cast iron casserole made of cheers,product_question,product_question:5
+"u have stolen my money, i want a full refund immediately or i'm reporting u",escalation,escalation:10
+Hi there - hey how are you,chit_chat,chit_chat:12
+estimated delivery date for tp-100478?,order_tracking,order_tracking:14
+Hi there - hi,chit_chat,chit_chat:0
+"still waiting on my table lamp, any update?",order_tracking,order_tracking:11
+what is the king size fitted sheet made of,product_question,product_question:5
+which courier is delivering tp-100191,order_tracking,order_tracking:13
+what are ur opening hours,policy_question,policy_question:7
+the wine glasses smelled of burning plastic and smoked,escalation,escalation:18
+is there an NHS discount,policy_question,policy_question:24
+"Hi, i'm contacting my solicitor about this",escalation,escalation:7
+is the Pine Pro wok microwave safe,product_question,product_question:16
+"still waiting on my storage ottoman, any update?",order_tracking,order_tracking:11
+"Hello, thanks for your help",chit_chat,chit_chat:13
+hey how do i clean my pillow,product_question,product_question:9
+how many does the stoneware dinner set set include,product_question,product_question:20
+what is the table lamp made of,product_question,product_question:5
+What size is the soy candle,product_question,product_question:1
+Order TP-100303 - what's the status please,order_tracking,order_tracking:10
+has my ordr shipped? its tp-100212,order_tracking,order_tracking:3
+i ordered a bedside table 3 ago and nothing yet,order_tracking,order_tracking:6
+do you do discounts for bulk orders,policy_question,policy_question:23
+my child swallowed a piece that broke off the knife block,escalation,escalation:15
+"can u update my address for order tp-100289 to 14 mill road, york",order_action,order_action:9
+absolutely disgusting service. never shopping here again. sort TP-100464 out or i'll post everywhere,escalation,escalation:6
+is the sideboard microwave safe,product_question,product_question:16
+do you have the throw blanket in stock?,product_question,product_question:2
+how do i clean my bamboo bath mat,product_question,product_question:9
+I want to exchange my wine glasses,order_action,order_action:21
+what is the bamboo bath mat made of,product_question,product_question:5
+the sideboard is missing from my parcel TP-100177,order_action,order_action:20
+"hi, can you tell me where order TP-100415 is",order_tracking,order_tracking:1
+Hi there - you lot are a joke. i want compensation for my wasted time,escalation,escalation:19
+the pasta bowls is missing from my parcel TP-100254,order_action,order_action:20
+How long does the non-stick saucepan set candle burn for,product_question,product_question:10
+Do I pay customs if I order to Ireland thanks,policy_question,policy_question:25
+"hi, can you tell me where order TP-100100 is?",order_tracking,order_tracking:1
+"hi, can you tell me where order tp-100373 is?",order_tracking,order_tracking:1
+"this is ridiculous, third time I've contacted you about TP-100296. I want a manager NOW cheers",escalation,escalation:0
+can i pay in instalments,policy_question,policy_question:19
+my order TP-100485 seems stuck at the depot,order_tracking,order_tracking:21
+"Hi, Ok great",chit_chat,chit_chat:8
+"can you resend order TP-100415, it never came and i want a replacement",order_action,order_action:22
+is the pillow induction compatible,product_question,product_question:3
+hey Bye,chit_chat,chit_chat:9
+what size is the kettle,product_question,product_question:1
+hey can i swap the pasta bowls for a different colour,order_action,order_action:16
+"u have stolen my money, i want a full refund immediately or i'm reporting you",escalation,escalation:10
+i need to change the delivery address on tp-100142,order_action,order_action:3
+is delivary carbon neutral,policy_question,policy_question:18
+stop my oder TP-100184 before it ships,order_action,order_action:17
+"Hello, if i dont get my money back today i'm going to trading standards",escalation,escalation:1
+is the soy candle induction compatible,product_question,product_question:3
+"can u resend oder TP-100520, it never came and i want a replacement thanks",order_action,order_action:22
+"Hello, is there an nhs discount",policy_question,policy_question:24
+"this is ridiculous, third time I've contacted you about TP-100492. I want a manager NOW",escalation,escalation:0
+the pasta bowls is missing from my parcel TP-100408,order_action,order_action:20
+What is your returns policy asap,policy_question,policy_question:2
+Hi there - what does final sale mean,policy_question,policy_question:27
+the storage ottoman is missing from my parcel tp-100450,order_action,order_action:20
+"Hello, how do i contact customer service",policy_question,policy_question:16
+Do you have the linen duvet cover in stock?,product_question,product_question:2
+is the knife block induction compatible,product_question,product_question:3
+"hey this is ridiculous, third time I've contacted you about TP-100359. I want a manager NOW",escalation,escalation:0
+what is the storage ottoman made of,product_question,product_question:5
+Did u send my oder yet? number TP-100121,order_tracking,order_tracking:12
+how long do I have to return something,policy_question,policy_question:5
+who won the football last night cheers,chit_chat,chit_chat:17
+"Hi, bye",chit_chat,chit_chat:9
+hey i need to change the delivery address on TP-100275,order_action,order_action:3
+do u sell bedside tables,product_question,product_question:15
+"Hi, thank you, that's all",chit_chat,chit_chat:3
+order tp-100100 - what's the status please asap,order_tracking,order_tracking:10
+is the storage ottoman induction compatible,product_question,product_question:3
+"this is ridiculous, third time i've contacted you about tp-100198. i want a manager now",escalation,escalation:0
+i need to change the delivery address on TP-100177 thanks,order_action,order_action:3
+"Hi there - let me talk to a human please, this bot isnt helping",escalation,escalation:12
+thanks for your help,chit_chat,chit_chat:13
+"Hi, how do i contact customer service",policy_question,policy_question:16
+is ordr TP-100436 out for delivary today,order_tracking,order_tracking:7
+estimated delivary date for TP-100401,order_tracking,order_tracking:14
+"the king size fitted sheet arrived broken, i'd like a refund",order_action,order_action:4
+my parcel says delivered but i havent got it thanks,order_tracking,order_tracking:9
+when will my order arrive,order_tracking,order_tracking:5
+my child swallowed a piece that broke off the wine glasses,escalation,escalation:15
+how do I get the newsletter discount,policy_question,policy_question:22
+hey hey how are you,chit_chat,chit_chat:12
+what does final sale mean,policy_question,policy_question:27
+how long does standard delivery take asap,policy_question,policy_question:26
+"it's been 4 days since i ordered, where's my stuff x",order_tracking,order_tracking:15
+is my oak chopping board on its way,order_tracking,order_tracking:18
+i ordered a throw blanket 10 days ago and nothing yet,order_tracking,order_tracking:6
+"the bedside table came damaged in the box, order TP-100513",order_action,order_action:11
+"Lovely, appreciate it thanks",chit_chat,chit_chat:14
+absolutely disgusting service. never shopping here again. sort tp-100331 out or i'll post everywhere,escalation,escalation:6
+"Hi, how heavy is the king size fitted sheet",product_question,product_question:14
+"Hi, can i return the bath towel set from tp-100408",order_action,order_action:2
+"Hi, how long do refunds take",policy_question,policy_question:3
+"Hello, can i pay in instalments",policy_question,policy_question:19
+"the non-stick saucepan set arrived broken, I'd like a refnd",order_action,order_action:4
+hey can you tell me a joke,chit_chat,chit_chat:10
+"you have stolen my money, i want a full refund immediately or i'm reporting you",escalation,escalation:10
+"the bamboo bath mat came damaged in the box, oder TP-100422",order_action,order_action:11
+how do i clean my sideboard,product_question,product_question:9
+do you do gift wrapping,policy_question,policy_question:17
+can u check on my ordr please,order_tracking,order_tracking:20
+What's ur warranty on furniture,policy_question,policy_question:20
+i need to change the delivary address on TP-100149,order_action,order_action:3
+is dilivery carbon neutral,policy_question,policy_question:18
+thanks for ur help thanks,chit_chat,chit_chat:13
+how many does the non-stick saucepan set set include,product_question,product_question:20
+"Hello, do you offer student discount",policy_question,policy_question:11
+do you deliver to Ireland?,policy_question,policy_question:1
+what size is the toaster,product_question,product_question:1
+how many does the coffee mugs set include,product_question,product_question:20
+hey how are u,chit_chat,chit_chat:12
+has my order shipped? its TP-100401,order_tracking,order_tracking:3
+"i returned my bath towel set 4 days ago, where's my refund?",order_action,order_action:14
+my order TP-100366 seems stuck at the depot,order_tracking,order_tracking:21
+i'd like to return part of order TP-100443,order_action,order_action:10
+Hi there - do you do discounts for bulk orders,policy_question,policy_question:23
+"Hi, what are your opening hours",policy_question,policy_question:7
+perfect thanks cheers,chit_chat,chit_chat:19
+do I pay customs if I ordr to the US,policy_question,policy_question:25
+hey if i dont get my money back today i'm going to trading standards,escalation,escalation:1
+"the stoneware dinner set came damaged in the box, oder TP-100254 thanks",order_action,order_action:11
+thanks for ur help,chit_chat,chit_chat:13
+i ordered a sideboard two weeks ago and nothing yet,order_tracking,order_tracking:6
+"Hi, is the king size fitted sheet dishwasher safe",product_question,product_question:0
+do I pay customs if I order to Spain,policy_question,policy_question:25
+"Hello, what's your name",chit_chat,chit_chat:15
+"Hello, how many does the wine glasses set include",product_question,product_question:20
+I want to exchange my soy candle,order_action,order_action:21
+"Hi, you have stolen my money, i want a full refund immediately or i'm reporting you",escalation,escalation:10
+Hi there - is delivery carbon neutral,policy_question,policy_question:18
+cancel TP-100499 i ordered by mistake,order_action,order_action:7
+Is oder TP-100135 out for dilivery today,order_tracking,order_tracking:7
+is the kettle microwave safe,product_question,product_question:16
+i'd like to return part of order TP-100555,order_action,order_action:10
+can u check on my oder please,order_tracking,order_tracking:20
+do you deliver to the us?,policy_question,policy_question:1
+start a return for tp-100429 please,order_action,order_action:19
+"Hi, can i return the cast iron casserole from tp-100317",order_action,order_action:2
+"the stoneware dinner set arrived broken, I'd like a refund",order_action,order_action:4
+which courier is delivering TP-100317,order_tracking,order_tracking:13
+"your pine pro frying pan burned my hand, this is dangerous",escalation,escalation:4
+when will my order arrive x,order_tracking,order_tracking:5
+did you send my order yet? number TP-100107,order_tracking,order_tracking:12
+"Hi, if i dont get my money back today i'm going to trading standards",escalation,escalation:1
+how do i clean my throw blanket,product_question,product_question:9
+"I returned my pasta bowls 5 ago, where's my refund?",order_action,order_action:14
+order tp-100233 - what's the status please,order_tracking,order_tracking:10
+"lovely, appreciate it asap",chit_chat,chit_chat:14
+is there free delivery cheers,policy_question,policy_question:6
+"brilliant, have a good day",chit_chat,chit_chat:22
+"your soy candle burned my hand, this is dangerous",escalation,escalation:4
+how long does the stoneware dinner set candle burn for,product_question,product_question:10
+Hi there - my child swallowed a piece that broke off the non-stick saucepan set,escalation,escalation:15
+order tp-100506 - what's the status please,order_tracking,order_tracking:10
+start a return for tp-100555 please,order_action,order_action:19
+is the stoneware dinner set microwave safe asap,product_question,product_question:16
+"this is ridiculous, third time I've contacted you about TP-100450. I want a manager NOW",escalation,escalation:0
+can i swap the table lamp for a different colour,order_action,order_action:16
+is the knife block dishwasher safe?,product_question,product_question:0
+Hi there - do you do gift wrapping,policy_question,policy_question:17
+I need to change the delivery address on TP-100373 asap,order_action,order_action:3
+hey perfect thanks,chit_chat,chit_chat:19
+"Hi, how long do i have to return something",policy_question,policy_question:5
+perfect thanks x,chit_chat,chit_chat:19
+I'm contacting my solicitor about this,escalation,escalation:7
+can i swap the pine pro wok for a different colour,order_action,order_action:16
+the cast iron casserole smelled of burning plastic and smoked,escalation,escalation:18
+is the table lamp microwave safe,product_question,product_question:16
+is the table lamp induction compatible,product_question,product_question:3
+"hey still waiting on my reed diffuser, any update?",order_tracking,order_tracking:11
+How do i clean my pasta bowls,product_question,product_question:9
+"my table lamp is faulty, can you replace it? TP-100261 cheers",order_action,order_action:8
+stop my order tp-100429 before it ships,order_action,order_action:17
+"hey thank you, that's all",chit_chat,chit_chat:3
+you lot are a joke. I want compensation for my wasted time asap,escalation,escalation:19
+Estimated delivery date for TP-100583?,order_tracking,order_tracking:14
+estimated delivery date for TP-100331,order_tracking,order_tracking:14
+"u have stolen my money, i want a full refnd immediately or i'm reporting you",escalation,escalation:10
+"Lovely, appreciate it x",chit_chat,chit_chat:14
+my order TP-100170 seems stuck at the depot thanks,order_tracking,order_tracking:21
+do you do gift wrapping asap,policy_question,policy_question:17
+hey who won the football last night,chit_chat,chit_chat:17
+"your cast iron casserole burned my hand, this is dangerous",escalation,escalation:4
+absolutely disgusting service. never shopping here again. sort TP-100345 out or i'll post everywhere,escalation,escalation:6
+i'd like to return part of order TP-100583,order_action,order_action:10
+how long does the kettle candle burn for,product_question,product_question:10
+"lovely, appreciate it",chit_chat,chit_chat:14
+"Hello, Is delivery carbon neutral thanks",policy_question,policy_question:18
+hey how are you asap,chit_chat,chit_chat:12
+"refund my non-stick saucepan set please, it's not what i expected",order_action,order_action:6
+order TP-100457 - what's the status please,order_tracking,order_tracking:10
+hey I'm contacting my solicitor about this,escalation,escalation:7
+Hi there - hiya,chit_chat,chit_chat:20
+"can you resend oder TP-100198, it never came and i want a replacement",order_action,order_action:22
+test cheers,chit_chat,chit_chat:21
+do u deliver on saturdays,policy_question,policy_question:21
+"Hello, how heavy is the Pine Pro frying pan",product_question,product_question:14
+can u help me with my maths homework x,chit_chat,chit_chat:16
+"Hello, good morning",chit_chat,chit_chat:4
+How heavy is the Pine Pro wok,product_question,product_question:14
+can i get the sideboard engraved,product_question,product_question:19
+hey thanks for your help thanks,chit_chat,chit_chat:13
+i'd like to return part of order TP-100548,order_action,order_action:10
+do you offer student discount x,policy_question,policy_question:11
+can i return the pillow from TP-100471,order_action,order_action:2
+hey what does final sale mean,policy_question,policy_question:27
+hey what size is the bath towel set,product_question,product_question:1
+has my oder shipped? its tp-100597,order_tracking,order_tracking:3
+stop my ordr TP-100506 before it ships,order_action,order_action:17
+who won the football last night x,chit_chat,chit_chat:17
+do you sell pine pro woks,product_question,product_question:15
+does the linen duvet cover come with a warranty,product_question,product_question:11
+hey ok great cheers,chit_chat,chit_chat:8
+did u send my ordr yet? number tp-100303,order_tracking,order_tracking:12
+what size is the non-stick saucepan set,product_question,product_question:1
+what is the oak chopping board made of,product_question,product_question:5
+is order TP-100191 out for delivery today,order_tracking,order_tracking:7
+the oak chopping board smelled of burning plastic and smoked,escalation,escalation:18
+i'd like to return part of order TP-100254,order_action,order_action:10
+"hi, can you tell me where ordr TP-100345 is",order_tracking,order_tracking:1
+do gift cards expire cheers,policy_question,policy_question:15
+hey can i return the pine pro frying pan from tp-100114,order_action,order_action:2
+"Hello, how many does the cast iron casserole set include",product_question,product_question:20
+my child swallowed a piece that broke off the pillow,escalation,escalation:15
+how much is express delivary,policy_question,policy_question:12
+can i return the oak chopping board from TP-100275,order_action,order_action:2
+"this is ridiculous, third time i've contacted you about tp-100422. i want a manager now",escalation,escalation:0
+"i returned my kettle 5 ago, where's my refund?",order_action,order_action:14
+is my non-stick saucepan set on its way,order_tracking,order_tracking:18
+i want to speak to a real person not a bot,escalation,escalation:5
+can i get the Pine Pro wok engraved,product_question,product_question:19
+is the reed diffuser microwave safe,product_question,product_question:16
+when will my order arrive thanks,order_tracking,order_tracking:5
+hiya x,chit_chat,chit_chat:20
+"the wine glasses arived broken, i'd like a refund",order_action,order_action:4
+is the coffee mugs microwave safe,product_question,product_question:16
+what is your returns policy,policy_question,policy_question:2
+is my bedside table on its way,order_tracking,order_tracking:18
+"Hi, do you deliver to Australia?",policy_question,policy_question:1
+Hi there - i'd like to return part of order TP-100135,order_action,order_action:10
+how heavy is the pillow,product_question,product_question:14
+i ordered a cast iron casserole a week ago and nothing yet,order_tracking,order_tracking:6
+i want to speak to a real person not a bot x,escalation,escalation:5
+is the throw blanket induction compatible,product_question,product_question:3
+"my bath towel set is faulty, can you replace it? TP-100107 asap",order_action,order_action:8
+is there free delivary asap,policy_question,policy_question:6
+"Hi there - brilliant, have a good day",chit_chat,chit_chat:22
+"Hi, brilliant, have a good day",chit_chat,chit_chat:22
+i'd like to return part of order TP-100163 asap,order_action,order_action:10
+estimated delivery date for tp-100233?,order_tracking,order_tracking:14
+what's your name x,chit_chat,chit_chat:15
+Hi there - do gift cards expire,policy_question,policy_question:15
+is order TP-100219 out for delivery today,order_tracking,order_tracking:7
+cancel TP-100548 i ordered by mistake,order_action,order_action:7
+what is the bedside table made of,product_question,product_question:5
+"Hello, how much is express delivery",policy_question,policy_question:12
+"Hi, let me talk to a human please, this bot isnt helping cheers",escalation,escalation:12
+if i dont get my money back today i'm going to trading standards,escalation,escalation:1
+you lot are a joke. i want compensation for my wasted time thanks,escalation,escalation:19
+who won the football last night,chit_chat,chit_chat:17
+"Hi, do you deliver to the Netherlands?",policy_question,policy_question:1
+is my storage ottoman on its way,order_tracking,order_tracking:18
+hiya thanks,chit_chat,chit_chat:20
+"Hello, is order tp-100121 out for delivery today",order_tracking,order_tracking:7
+do you offer student discount thanks,policy_question,policy_question:11
+WHERE IS MY ORDER?? two weeks and NOTHING. worst company ever,escalation,escalation:9
+can i return the oak chopping board from TP-100114,order_action,order_action:2
+my order TP-100408 seems stuck at the depot,order_tracking,order_tracking:21
+i ordered a coffee mugs 3 ago and nothing yet,order_tracking,order_tracking:6
+hiya cheers,chit_chat,chit_chat:20
+"brilliant, have a good day asap",chit_chat,chit_chat:22
+has my order shipped? its TP-100590,order_tracking,order_tracking:3
+"This is ridiculous, third time I've contacted you about TP-100331. I want a manager NOW",escalation,escalation:0
+do u offer student discount,policy_question,policy_question:11
+is the bamboo bath mat dishwasher safe?,product_question,product_question:0
+"i'm doing a chargeback with my bank, you're useless",escalation,escalation:2
+"Hello, Do you offer student discount x",policy_question,policy_question:11
+"Hi, hey how are you",chit_chat,chit_chat:12
+is the sideboard dishwasher safe?,product_question,product_question:0
+hey has my order shipped? its tp-100555,order_tracking,order_tracking:3
+how long does the knife block candle burn for,product_question,product_question:10
+hey how are you thanks,chit_chat,chit_chat:12
+"can u update my address for ordr TP-100219 to 14 Mill Road, York",order_action,order_action:9
+"Hi, did you send my oder yet? number tp-100233",order_tracking,order_tracking:12
+the reed diffuser smelled of burning plastic and smoked,escalation,escalation:18
+"Hi there - the toaster arrived broken, I'd like a refund",order_action,order_action:4
+is there free delivery,policy_question,policy_question:6
+"still waiting on my king size fitted sheet, any update?",order_tracking,order_tracking:11
+what are the dimensions of the bath towel set,product_question,product_question:21
+"can you resend order tp-100562, it never came and i want a replacement",order_action,order_action:22
+ordr TP-100450 - what's the status pls,order_tracking,order_tracking:10
+i want to exchange my kettle,order_action,order_action:21
+"the stoneware dinner set came damaged in the box, order TP-100436",order_action,order_action:11
+Hi there - good morning,chit_chat,chit_chat:4
+how do i clean my cast iron casserole,product_question,product_question:9
+do u deliver to Germany?,policy_question,policy_question:1
+how do i clean my coffee mugs,product_question,product_question:9
+Hi there - Is there free delivery,policy_question,policy_question:6
+"Hi, test",chit_chat,chit_chat:21
+"can you update my address for oder TP-100121 to 14 Mill Road, York",order_action,order_action:9
+the toaster smelled of burning plastic and smoked,escalation,escalation:18
+has my ordr shipped? its TP-100464,order_tracking,order_tracking:3
+u lot are a joke. I want compensation for my wasted time,escalation,escalation:19
+can i swap the soy candle for a different colour,order_action,order_action:16
+"this is ridiculous, third time I've contacted you about TP-100261. I want a manager NOW",escalation,escalation:0
+cheers,chit_chat,chit_chat:7
+"ur toaster burned my hand, this is dangerous",escalation,escalation:4
+do you deliver to spain?,policy_question,policy_question:1
+"This is a scam, i'm reporting u to action fraud",escalation,escalation:14
+"hey brilliant, have a good day",chit_chat,chit_chat:22
+"your linen duvet cover burned my hand, this is dangerous cheers",escalation,escalation:4
+can u tell me a joke,chit_chat,chit_chat:10
+my order tp-100135 seems stuck at the depot,order_tracking,order_tracking:21
+"Hi, can you help me with my maths homework",chit_chat,chit_chat:16
+do you do discounts for bulk orders cheers,policy_question,policy_question:23
+stop my order tp-100107 before it ships,order_action,order_action:17
+do you deliver to france?,policy_question,policy_question:1
+my child swallowed a piece that broke off the pine pro wok,escalation,escalation:15
+"the cast iron casserole came damaged in the box, oder tp-100380",order_action,order_action:11
+How many does the knife block set include,product_question,product_question:20
+can i return the stoneware dinner set from TP-100107,order_action,order_action:2
+Hi there - i want to speak to a real person not a bot,escalation,escalation:5
+what size is the pine pro frying pan,product_question,product_question:1
+how heavy is the toaster,product_question,product_question:14
+Hi there - can you tell me a joke,chit_chat,chit_chat:10
+"this is ridiculous, third time i've contacted you about tp-100219. i want a manager now",escalation,escalation:0
+"can you update my address for order tp-100471 to 14 mill road, york",order_action,order_action:9
+"Hello, my child swallowed a piece that broke off the Pine Pro frying pan",escalation,escalation:15
+absolutely disgusting service. never shopping here again. sort TP-100401 out or i'll post everywhere,escalation,escalation:6
+"your stoneware dinner set burned my hand, this is dangerous",escalation,escalation:4
+Hi there - is order TP-100254 out for delivery today,order_tracking,order_tracking:7
+i want to exchange my oak chopping board,order_action,order_action:21
+"your knife block burned my hand, this is dangerous",escalation,escalation:4
+"hi, can you tell me where order TP-100128 is?",order_tracking,order_tracking:1
+do you deliver to Belgium?,policy_question,policy_question:1
+Is delivery carbon neutral,policy_question,policy_question:18
+i ordered a linen duvet cover 3 ago and nothing yet,order_tracking,order_tracking:6
+the tracking link isnt working for TP-100156,order_tracking,order_tracking:19
+"The linen duvet cover arrived broken, I'd like a refund",order_action,order_action:4
+how heavy is the pine pro frying pan,product_question,product_question:14
+ok great cheers,chit_chat,chit_chat:8
+"i returned my cast iron casserole 10 days ago, where's my refund",order_action,order_action:14
+"Hello, WHERE IS MY ORDER?? 4 days and NOTHING. worst company ever",escalation,escalation:9
+where is my order?? 4 days and nothing. worst company ever,escalation,escalation:9
+"Hello, my order tp-100597 seems stuck at the depot",order_tracking,order_tracking:21
+"your Pine Pro wok burned my hand, this is dangerous",escalation,escalation:4
+My order TP-100499 seems stuck at the depot,order_tracking,order_tracking:21
+Is delivery carbon neutral thanks,policy_question,policy_question:18
+"I returned my stoneware dinner set 10 days ago, where's my refund?",order_action,order_action:14
+is the bedside table microwave safe,product_question,product_question:16
+The bath towel set smelled of burning plastic and smoked,escalation,escalation:18
+"your pasta bowls burned my hand, this is dangerous",escalation,escalation:4
+absolutely disgusting service. never shopping here again. sort TP-100506 out or i'll post everywhere,escalation,escalation:6
+the pillow is missing from my parcel TP-100261,order_action,order_action:20
+Hi there - how many does the stoneware dinner set set include,product_question,product_question:20
+how much is express delivery,policy_question,policy_question:12
+"the sideboard arrived broken, I'd like a refund asap",order_action,order_action:4
+"Hi, lovely, appreciate it",chit_chat,chit_chat:14
+hiya asap,chit_chat,chit_chat:20
+Hi there - how do i contact customer service,policy_question,policy_question:16
+i need to change the delivery address on TP-100373,order_action,order_action:3
+"The cast iron casserole arrived broken, I'd like a refund",order_action,order_action:4
+"Hello, let me talk to a human please, this bot isnt helping",escalation,escalation:12
+"Hi, hey how are u",chit_chat,chit_chat:12
+the throw blanket smelled of burning plastic and smoked,escalation,escalation:18
+is the toaster induction compatible,product_question,product_question:3
+"Hello, how long does standard delivery take",policy_question,policy_question:26
+does the bamboo bath mat come with a warranty,product_question,product_question:11
+"my bamboo bath mat is faulty, can you replace it? tp-100114",order_action,order_action:8
+"Hi, estimated delivery date for TP-100450?",order_tracking,order_tracking:14
+my child swallowed a piece that broke off the storage ottoman,escalation,escalation:15
+"refund my pillow please, it's not what i expected",order_action,order_action:6
+"Hello, cheers",chit_chat,chit_chat:7
+"can you update my address for order TP-100275 to 14 Mill Road, York",order_action,order_action:9
+do you have the pine pro wok in stock?,product_question,product_question:2
+do u sell bath towel sets,product_question,product_question:15
+"Hello, is the table lamp microwave safe asap",product_question,product_question:16
+estimated delivery date for TP-100562,order_tracking,order_tracking:14
+i want to exchange my linen duvet cover,order_action,order_action:21
+cancell tp-100366 i ordered by mistake,order_action,order_action:7
+Do u do discounts for bulk orders,policy_question,policy_question:23
+"can u resend order tp-100219, it never came and i want a replacement",order_action,order_action:22
+do I pay customs if I order to the US,policy_question,policy_question:25
+ok great,chit_chat,chit_chat:8
+"Hi, hi, can you tell me where ordr tp-100191 is?",order_tracking,order_tracking:1
+can i get the king size fitted sheet engraved thanks,product_question,product_question:19
+"Hi, u have stolen my money, i want a full refnd immediately or i'm reporting you",escalation,escalation:10
+"Hi there - your pasta bowls burned my hand, this is dangerous",escalation,escalation:4
+"Hi, hiya",chit_chat,chit_chat:20
+"refund my Pine Pro frying pan please, it's not what i expected",order_action,order_action:6
+"lovely, appreciate it cheers",chit_chat,chit_chat:14
+hey my child swallowed a piece that broke off the non-stick saucepan set,escalation,escalation:15
+Hi there - thanks for your help,chit_chat,chit_chat:13
+"Your bamboo bath mat burned my hand, this is dangerous",escalation,escalation:4
+do you have the oak chopping board in stock?,product_question,product_question:2
+Hi there - Perfect thanks,chit_chat,chit_chat:19
+what's your warranty on furniture x,policy_question,policy_question:20
+stop my order TP-100268 before it ships,order_action,order_action:17
+the bedside table smelled of burning plastic and smoked,escalation,escalation:18
+hey do you do gift wrapping,policy_question,policy_question:17
+"Hello, what are your opening hours",policy_question,policy_question:7
+can i get the tracking number for my oder,order_tracking,order_tracking:8
+"the storage ottoman came damaged in the box, ordr TP-100576",order_action,order_action:11
+bye,chit_chat,chit_chat:9
+can i get the stoneware dinner set engraved,product_question,product_question:19
+"Hello, refund my pillow please, it's not what i expected",order_action,order_action:6
+the sideboard smelled of burning plastic and smoked,escalation,escalation:18
+is the Pine Pro wok induction compatible,product_question,product_question:3
+can i get the toaster engraved,product_question,product_question:19
+"Hello, hiya",chit_chat,chit_chat:20
+is the storage ottoman microwave safe,product_question,product_question:16
+can i swap the reed diffuser for a different colour,order_action,order_action:16
+what size is the knife block,product_question,product_question:1
+how heavy is the oak chopping board,product_question,product_question:14
+what are the dimensions of the linen duvet cover,product_question,product_question:21
+i'd like to return part of order TP-100457,order_action,order_action:10
+hey hiya,chit_chat,chit_chat:20
+absolutely disgusting service. never shopping here again. sort TP-100191 out or i'll post everywhere,escalation,escalation:6
+what is ur returns policy,policy_question,policy_question:2
+hey what is the table lamp made of,product_question,product_question:5
+do I pay customs if I order to Belgium,policy_question,policy_question:25
+What's ur name cheers,chit_chat,chit_chat:15
+"Hello, thank you, that's all",chit_chat,chit_chat:3
+what's ur name,chit_chat,chit_chat:15
+perfect thanks,chit_chat,chit_chat:19
+"this is ridiculous, third time i've contacted you about tp-100597. i want a manager now",escalation,escalation:0
+"Hello, WHERE IS MY ORDER?? 10 days and NOTHING. worst company ever",escalation,escalation:9
+"this is ridiculous, third time I've contacted u about TP-100212. I want a manager NOW",escalation,escalation:0
+has my ordr shipped? its tp-100247,order_tracking,order_tracking:3
+start a return for TP-100359 plz,order_action,order_action:19
+"my pillow is faulty, can you replace it? tp-100576 thanks",order_action,order_action:8
+my child swallowed a piece that broke off the sideboard,escalation,escalation:15
+"Hi, can you check on my order please",order_tracking,order_tracking:20
+where is my order?? 10 days and nothing. worst company ever,escalation,escalation:9
+"i returned my cast iron casserole 4 days ago, where's my refund?",order_action,order_action:14
+what's your name cheers,chit_chat,chit_chat:15
+Hi there - i'm contacting my solicitor about this,escalation,escalation:7
+Hi there - what's your name,chit_chat,chit_chat:15
+my order tp-100163 seems stuck at the depot,order_tracking,order_tracking:21
+absolutely disgusting service. never shopping here again. sort TP-100597 out or i'll post everywhere,escalation,escalation:6
+the kettle is missing from my parcel tp-100464,order_action,order_action:20
+My child swallowed a piece that broke off the oak chopping board,escalation,escalation:15
+Do u deliver to France,policy_question,policy_question:1
+"hey this is ridiculous, third time I've contacted you about TP-100296. I want a manager NOW",escalation,escalation:0
+can you help me with my maths homework,chit_chat,chit_chat:16
+"can you resend order TP-100149, it never came and i want a replacement",order_action,order_action:22
+how do i clean my storage ottoman,product_question,product_question:9
+What is the bath towel set made of,product_question,product_question:5
+"Hello, you lot are a joke. I want compensation for my wasted time",escalation,escalation:19
+the toaster is missing from my parcel TP-100310,order_action,order_action:20
+estimated dilivery date for TP-100422?,order_tracking,order_tracking:14
+Hi x,chit_chat,chit_chat:0
+hey the storage ottoman smelled of burning plastic and smoked,escalation,escalation:18
+"let me talk to a human please, this bot isnt helping",escalation,escalation:12
+hey my parcel says delivered but i havent got it,order_tracking,order_tracking:9
+"this is ridiculous, third time i've contacted u about tp-100296. i want a manager now",escalation,escalation:0
+how long does the bath towel set candle burn for,product_question,product_question:10
+"Hello, is there free delivery",policy_question,policy_question:6
+Has my order shipped? its TP-100541,order_tracking,order_tracking:3
+my order TP-100569 seems stuck at the depot,order_tracking,order_tracking:21
+i'd like to return part of order tp-100597,order_action,order_action:10
+is oder TP-100212 out for dilivery today,order_tracking,order_tracking:7
+"hi, can you tell me where order tp-100569 is?",order_tracking,order_tracking:1
+hey ok great,chit_chat,chit_chat:8
+"i returned my coffee mugs two weeks ago, where's my refund",order_action,order_action:14
+"Hi, do gift cards expire",policy_question,policy_question:15
+does the knife block come with a warranty,product_question,product_question:11
+what are the dimensions of the sideboard,product_question,product_question:21
+do you deliver on saturdays,policy_question,policy_question:21
+how do i clean my bedside table,product_question,product_question:9
+The bamboo bath mat smelled of burning plastic and smoked,escalation,escalation:18
+"Hello, do I pay customs if I order to France",policy_question,policy_question:25
+estimated delivery date for TP-100212?,order_tracking,order_tracking:14
+"Hello, did u send my oder yet? number tp-100282",order_tracking,order_tracking:12
+"Hello, what does final sale mean",policy_question,policy_question:27
+test,chit_chat,chit_chat:21
+is my pillow on its way,order_tracking,order_tracking:18
+cheers x,chit_chat,chit_chat:7
+hey is there free dilivery,policy_question,policy_question:6
+did you send my order yet? number TP-100415,order_tracking,order_tracking:12
+"it's been 3 since I ordered, where's my stuff",order_tracking,order_tracking:15
+hey can i swap the king size fitted sheet for a different colour,order_action,order_action:16
+Did u send my ordr yet? number TP-100310,order_tracking,order_tracking:12
+Hi there - how long do I have to return something,policy_question,policy_question:5
+what are the dimensions of the bamboo bath mat,product_question,product_question:21
+"my kettle is faulty, can you replace it? TP-100310",order_action,order_action:8
+hey i need to change the delivery address on TP-100597,order_action,order_action:3
+"Hi, still waiting on my cast iron casserole, any update",order_tracking,order_tracking:11
+how many does the oak chopping board set include,product_question,product_question:20
+what are the dimensions of the storage ottoman,product_question,product_question:21
+"Hi, refund my coffee mugs please, it's not what i expected",order_action,order_action:6
+do you do discounts for bulk orders asap,policy_question,policy_question:23
+is there free delivary,policy_question,policy_question:6
+"Hello, Perfect thanks",chit_chat,chit_chat:19
+"i returned my storage ottoman a week ago, where's my refund?",order_action,order_action:14
+"can u update my address for ordr tp-100534 to 14 mill road, york",order_action,order_action:9
+"the table lamp came damaged in the box, ordr TP-100394",order_action,order_action:11
+my child swallowed a piece that broke off the Pine Pro frying pan,escalation,escalation:15
+is the oak chopping board microwave safe,product_question,product_question:16
+do u deliver to the US? cheers,policy_question,policy_question:1
+"Hi there - hi, can you tell me where order TP-100352 is?",order_tracking,order_tracking:1
+where is my order?? 5 and nothing. worst company ever,escalation,escalation:9
+does the reed diffuser come with a warranty,product_question,product_question:11
+which courier is delivering tp-100156,order_tracking,order_tracking:13
+"Hello, Brilliant, have a good day",chit_chat,chit_chat:22
+"hey Let me talk to a human please, this bot isnt helping cheers",escalation,escalation:12
+"Hello, did you send my oder yet? number tp-100163",order_tracking,order_tracking:12
+start a return for tp-100562 please,order_action,order_action:19
+"it's been 5 since I ordered, where's my stuff",order_tracking,order_tracking:15
+is there free dilivery,policy_question,policy_question:6
+what are your opening hours,policy_question,policy_question:7
+do u do gift wrapping,policy_question,policy_question:17
+Do you have the knife block in stock?,product_question,product_question:2
+is order TP-100366 out for delivery today,order_tracking,order_tracking:7
+do you have the pillow in stock?,product_question,product_question:2
+"this is ridiculous, third time I've contacted you about TP-100121. I want a manager NOW",escalation,escalation:0
+how heavy is the knife block thanks,product_question,product_question:14
+"Hi, can i return the bamboo bath mat from TP-100121",order_action,order_action:2
+"still waiting on my knife block, any update?",order_tracking,order_tracking:11
+what are the dimensions of the bedside table,product_question,product_question:21
+hey i want to speak to a real person not a bot,escalation,escalation:5
+how long does the throw blanket candle burn for,product_question,product_question:10
+cancell tp-100177 i ordered by mistake,order_action,order_action:7
+"Hello, can u update my address for oder TP-100247 to 14 Mill Road, York",order_action,order_action:9
+hey test,chit_chat,chit_chat:21
+can you tell me a joke,chit_chat,chit_chat:10
+do you deliver to Australia?,policy_question,policy_question:1
+"Hello, hey how are you",chit_chat,chit_chat:12
+is there free delivery x,policy_question,policy_question:6
+I want to exchange my stoneware dinner set,order_action,order_action:21
+"ur reed diffuser burned my hand, this is dangerous",escalation,escalation:4
+My child swallowed a piece that broke off the king size fitted sheet,escalation,escalation:15
+bye thanks,chit_chat,chit_chat:9
+"my knife block is faulty, can you replace it? TP-100415",order_action,order_action:8
+"Hi, hi",chit_chat,chit_chat:0
+do i pay customs if i order to france,policy_question,policy_question:25
+good morning asap,chit_chat,chit_chat:4
+hey do gift cards expire,policy_question,policy_question:15
+"hi, can u tell me where oder TP-100191 is?",order_tracking,order_tracking:1
+do I pay customs if I order to Australia,policy_question,policy_question:25
+"your kettle burned my hand, this is dangerous",escalation,escalation:4
+can i return the linen duvet cover from TP-100422,order_action,order_action:2
+can i get the tracking number for my order,order_tracking,order_tracking:8
+What is the Pine Pro wok made of,product_question,product_question:5
+do you offer student discount,policy_question,policy_question:11
+can i return the coffee mugs from TP-100261,order_action,order_action:2
+"i returned my pillow a week ago, where's my refund?",order_action,order_action:14
+"I returned my non-stick saucepan set 3 ago, where's my refund?",order_action,order_action:14
+what are the dimensions of the pasta bowls,product_question,product_question:21
+how do i clean my table lamp,product_question,product_question:9
+hey Is there free delivery,policy_question,policy_question:6
+is the cast iron casserole microwave safe,product_question,product_question:16
+do you sell pine pro frying pans,product_question,product_question:15
+hey how are you,chit_chat,chit_chat:12
+i ordered a reed diffuser two weeks ago and nothing yet,order_tracking,order_tracking:6
+Can u help me with my maths homework,chit_chat,chit_chat:16
+"hi, can you tell me where order TP-100268 is?",order_tracking,order_tracking:1
+how many does the kettle set include,product_question,product_question:20
+is my knife block on its way,order_tracking,order_tracking:18
+Hi there - what are your opening hours,policy_question,policy_question:7
+hey how do i clean my bath towel set,product_question,product_question:9
+can i swap the oak chopping board for a different colour,order_action,order_action:16
+hey how do I get the newsletter discount,policy_question,policy_question:22
+has my order shipped? its TP-100373,order_tracking,order_tracking:3
+Hi there - the soy candle smelled of burning plastic and smoked,escalation,escalation:18
+the tracking link isnt working for TP-100548,order_tracking,order_tracking:19
+"Hello, bye",chit_chat,chit_chat:9
+did you send my order yet? number TP-100247,order_tracking,order_tracking:12
+i ordered a toaster 10 days ago and nothing yet,order_tracking,order_tracking:6
+Hi there - the kettle is missing from my parcel tp-100289,order_action,order_action:20
+how long does standard delivery take,policy_question,policy_question:26
+my order tp-100233 seems stuck at the depot,order_tracking,order_tracking:21

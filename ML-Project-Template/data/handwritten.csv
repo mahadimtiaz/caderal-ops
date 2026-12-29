@@ -1,0 +1,121 @@
+text,label,template
+Morning! Just wondering if my bits have been posted yet? Ordered Sunday night,order_tracking,hand:0
+TP-100517 tracking stuck at leeds mail centre for like a week now,order_tracking,hand:1
+Any idea when my sheets will turn up?,order_tracking,hand:2
+the DPD app says my parcel is with a neighbour but which one lol,order_tracking,hand:3
+Could you let me know the expected delivery date for my recent purchase please,order_tracking,hand:4
+"has the sofa delivery slot been booked yet, havent had a text",order_tracking,hand:5
+"parcel marked as delivered at 2pm, I've been in all day and nothing came",order_tracking,hand:6
+status of TP-100433?,order_tracking,hand:7
+I paid for next day and it's now day 3,order_tracking,hand:8
+is it possible to see where my delivery is right now,order_tracking,hand:9
+Ordered a gift for my mum's birthday on Friday - will it make it by then? It's already been sent I think,order_tracking,hand:10
+"no email with tracking yet, was meant to get one when it shipped?",order_tracking,hand:11
+where abouts is my ordr,order_tracking,hand:12
+hello my candles were supposed to come yesterday,order_tracking,hand:13
+Quick one - has 100482 left your warehouse?,order_tracking,hand:14
+"my Dublin order, is it through customs yet",order_tracking,hand:15
+"only half my order has arrived, is the rest coming separately?",order_tracking,hand:16
+"can u chase the courier for me, nothing since tuesday",order_tracking,hand:17
+when's my stuff coming,order_tracking,hand:18
+Royal Mail tracking number doesn't seem to exist on their site,order_tracking,hand:19
+"I'd like my money back for the frying pan please, the handle is loose",order_action,hand:20
+"Moved house last week, can my order go to the new place instead? 3 Rose Court, Leeds LS6 2AB",order_action,hand:21
+"Changed my mind about the throw, how do I get a return label for it",order_action,hand:22
+Please cancel - I've found it cheaper elsewhere,order_action,hand:23
+plates arrived in pieces. photos attached. what now,order_action,hand:24
+Can you put the refund back on my PayPal not my card,order_action,hand:25
+"You sent me a single duvet cover, I ordered a double",order_action,hand:26
+"i want to send the ottoman back, can you collect it",order_action,hand:27
+"The toaster stopped working after 3 weeks, I'd like a replacement",order_action,hand:28
+"dropped off my return at the post office on monday, no refund yet",order_action,hand:29
+Two of the six wine glasses were smashed when I opened the box,order_action,hand:30
+"accidentally ordered two of the same thing, can you remove one before it goes out",order_action,hand:31
+my pine points weren't added to order TP-100388 can you add them,order_action,hand:32
+"need to return my lamp, it's a different shade to the photo",order_action,hand:33
+Can I get a partial refund since the box was crushed but item is fine?,order_action,hand:34
+"my discount code didn't apply at checkout, can you refund the 10%",order_action,hand:35
+"Hi, the cushion cover zip is broken, can you send another one",order_action,hand:36
+i'd like to return TP-100482 please,order_action,hand:37
+Order arrived but the knife block is missing,order_action,hand:38
+"pls refund the express postage, it came 4 days late",order_action,hand:39
+Does the large oval casserole work on an Aga?,product_question,hand:40
+Is your linen bedding pre-washed?,product_question,hand:41
+will the oak board warp if i leave it wet,product_question,hand:42
+What's the capacity of the stainless steel stockpot in litres,product_question,hand:43
+Are the stoneware bowls safe to use in the microwave,product_question,hand:44
+do the bath towels come in navy,product_question,hand:45
+how many hours do the big candles last,product_question,hand:46
+Is the bedside table already assembled or flat pack?,product_question,hand:47
+recommend a good pan for a beginner cook?,product_question,hand:48
+any idea when the grey storage ottoman is back?,product_question,hand:49
+Is the kettle cordless,product_question,hand:50
+"my cast iron has gone rusty, how do i fix it",product_question,hand:51
+can non-stick go under the grill,product_question,hand:52
+What thread count are the cotton sheets?,product_question,hand:53
+are the reed diffusers safe around cats,product_question,hand:54
+How wide is the sideboard? Need it to fit in an alcove of 150cm,product_question,hand:55
+difference between the 24cm and 28cm frying pan apart from size?,product_question,hand:56
+do your pans have PFAS in the coating,product_question,hand:57
+is the duvet cover the same size as a standard UK double?,product_question,hand:58
+what's the cheapest cast iron thing you sell,product_question,hand:59
+Do you ship to Northern Ireland and how much?,policy_question,hand:60
+how long have i got to send something back,policy_question,hand:61
+Can I use Klarna on a £20 order?,policy_question,hand:62
+Is there a minimum spend for free postage?,policy_question,hand:63
+Does Black Friday include the Pine Pro range?,policy_question,hand:64
+if i order on thursday evening with express when will it come,policy_question,hand:65
+What happens to my points if I return something?,policy_question,hand:66
+Can bedding be returned if I've opened the packet,policy_question,hand:67
+When do I need to order by to get things before christmas,policy_question,hand:68
+do you keep my card details on file,policy_question,hand:69
+Can I buy a gift card and send it to my sister by email?,policy_question,hand:70
+is your packaging plastic free,policy_question,hand:71
+what number can i ring you on,policy_question,hand:72
+do i get a VAT invoice for my business purchase,policy_question,hand:73
+Are you open on Sundays?,policy_question,hand:74
+Can I add an item to an order I already placed?,policy_question,hand:75
+Is there a discount for teachers?,policy_question,hand:76
+how do I delete my account and data,policy_question,hand:77
+what's the warranty on electricals,policy_question,hand:78
+"I live in Jersey, can you deliver here",policy_question,hand:79
+This is the THIRD time I've asked. Where is my refund?! Absolutely shocking,escalation,hand:80
+your lamp gave me an electric shock,escalation,hand:81
+"I've raised a dispute with Amex, don't bother replying",escalation,hand:82
+I want to make a formal complaint,escalation,hand:83
+"honestly the worst customer service I've ever had, I'm livid",escalation,hand:84
+The handle snapped off the pan while I was carrying boiling water. I have burns.,escalation,hand:85
+I'll be taking this to the small claims court,escalation,hand:86
+can i speak to an actual human being,escalation,hand:87
+Candle jar cracked while burning and scorched my table,escalation,hand:88
+Stop sending me bot replies. Escalate this.,escalation,hand:89
+you've taken £300 from my account and sent nothing. fraud.,escalation,hand:90
+I'm a journalist writing about companies that ignore refund requests,escalation,hand:91
+Fuming. Paid for next day delivery for a funeral and it never came.,escalation,hand:92
+The toaster started smoking and set off the fire alarm,escalation,hand:93
+Contacted you 5 times this week with zero response. Unacceptable.,escalation,hand:94
+I'm going to report this to Trading Standards,escalation,hand:95
+manager please. now.,escalation,hand:96
+"glass in the dinner set box, my son cut his finger badly opening it",escalation,hand:97
+"I'm disabled and the delivery driver left my 40kg parcel at the bottom of the stairs, I can't move it and nobody is helping",escalation,hand:98
+"where is my order?!?! been 3 weeks, ive emailed 4 times, i want my money back or i'm calling my bank",escalation,hand:99
+Hiya :),chit_chat,hand:100
+"Thank you, you've been really helpful!",chit_chat,hand:101
+Is anyone there?,chit_chat,hand:102
+"that's everything, ta",chit_chat,hand:103
+Are you AI or a person,chit_chat,hand:104
+good evening,chit_chat,hand:105
+what's 2+2,chit_chat,hand:106
+Can you write me a poem about kettles,chit_chat,hand:107
+nice one,chit_chat,hand:108
+sorry wrong chat,chit_chat,hand:109
+Merry Christmas!,chit_chat,hand:110
+hello?,chit_chat,hand:111
+ok thanks bye,chit_chat,hand:112
+how's your day going,chit_chat,hand:113
+great stuff,chit_chat,hand:114
+do you like working here,chit_chat,hand:115
+who is the prime minister,chit_chat,hand:116
+Afternoon,chit_chat,hand:117
+you're very quick at replying,chit_chat,hand:118
+no that's all I needed,chit_chat,hand:119

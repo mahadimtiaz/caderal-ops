@@ -1,0 +1,45 @@
+{
+ "outliers": {
+  "before": 31,
+  "after": 0,
+  "missing_before": 0,
+  "missing_after": 0
+ },
+ "capped": {
+  "accuracy": 0.7098765432098766,
+  "macro_f1": 0.6937221679157162
+ },
+ "not_capped": {
+  "accuracy": 0.7098765432098766,
+  "macro_f1": 0.6889804259667273
+ },
+ "shape": [
+  754,
+  1535
+ ],
+ "features": {
+  "text only": {
+   "accuracy": 0.6296296296296297,
+   "macro_f1": 0.6344027792275418
+  },
+  "text + new features": {
+   "accuracy": 0.7098765432098766,
+   "macro_f1": 0.6889804259667273
+  },
+  "text + new features + length bands": {
+   "accuracy": 0.7037037037037037,
+   "macro_f1": 0.682634847246406
+  },
+  "new features only": {
+   "accuracy": 0.5493827160493827,
+   "macro_f1": 0.5071785223959138
+  }
+ },
+ "reload_same": true,
+ "leak": {
+  "leaky": 0.9677338013063892,
+  "leaky_sd": 0.007537871745689587,
+  "clean": 0.6477234247522263,
+  "clean_sd": 0.04598557758449783
+ }
+}
